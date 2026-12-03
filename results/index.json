@@ -1,6 +1,20 @@
 {
   "runs": [
     {
+      "file": "2026-12-03-github.json",
+      "measured_at": "2026-12-03T07:37:57.220296+00:00",
+      "vantage": "github",
+      "totals": {
+        "sites": 230,
+        "comparable": 115,
+        "refuses_agents": 21,
+        "serves_agents_differently": 19,
+        "robots_bars_named_agents": 14,
+        "refuses_without_notice": 21,
+        "said_no_but_serves": 5
+      }
+    },
+    {
       "file": "2026-12-02-github.json",
       "measured_at": "2026-12-02T02:49:58.478293+00:00",
       "vantage": "github",
