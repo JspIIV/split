@@ -1,7 +1,7 @@
 {
-  "measured_at": "2026-12-16T02:25:41.869684+00:00",
+  "measured_at": "2026-12-16T17:20:47.248481+00:00",
   "vantage": "github",
-  "finished_at": "2026-12-16T02:27:23.774635+00:00",
+  "finished_at": "2026-12-16T17:22:30.587452+00:00",
   "method": "One homepage per site, fetched once per identity from the same machine within seconds, changing only the client identity. Nothing bypassed, nothing logged in. Sites that refuse the browser control are marked not_comparable and left out of the denominator, because refusing every non browser client is a different thing from refusing agents.",
   "identities": {
     "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0 Safari/537.36",
@@ -13,12 +13,12 @@
   },
   "totals": {
     "sites": 230,
-    "comparable": 116,
-    "refuses_agents": 23,
+    "comparable": 115,
+    "refuses_agents": 22,
     "serves_agents_differently": 20,
     "robots_bars_named_agents": 12,
-    "refuses_without_notice": 22,
-    "said_no_but_serves": 4
+    "refuses_without_notice": 21,
+    "said_no_but_serves": 3
   },
   "sites": [
     {
@@ -28,17 +28,17 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 364,
+          "bytes": 362,
           "final": "https://www.aa.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 90225,
-          "final": "https://www.aa.com/homePage.do"
+          "bytes": 89559,
+          "final": "https://www.aa.com/homePage.do?locale=en_US"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 95870,
+          "bytes": 89573,
           "final": "https://www.aa.com/homePage.do?locale=en_US"
         },
         "perplexity_user": {
@@ -48,7 +48,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 90225,
+          "bytes": 89739,
           "final": "https://www.aa.com/homePage.do"
         },
         "script": {
@@ -121,17 +121,17 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 1094397,
+          "bytes": 1094091,
           "final": "https://www.academy.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1094204,
+          "bytes": 1094202,
           "final": "https://www.academy.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1094397,
+          "bytes": 1094237,
           "final": "https://www.academy.com/"
         },
         "perplexity_user": {
@@ -141,12 +141,12 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1094204,
+          "bytes": 1094203,
           "final": "https://www.academy.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 1094397,
+          "bytes": 1094237,
           "final": "https://www.academy.com/"
         }
       },
@@ -171,7 +171,7 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 838207,
+          "bytes": 838208,
           "final": "https://group.accor.com/en"
         },
         "chatgpt_user": {
@@ -196,7 +196,7 @@
         },
         "script": {
           "status": 200,
-          "bytes": 838205,
+          "bytes": 838208,
           "final": "https://group.accor.com/en"
         }
       },
@@ -226,12 +226,12 @@
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 5224,
+          "bytes": 5223,
           "final": "https://www.acehardware.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 5331,
+          "bytes": 5330,
           "final": "https://www.acehardware.com/"
         },
         "perplexity_user": {
@@ -269,12 +269,12 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 762841,
+          "bytes": 762782,
           "final": "https://www.adidas.com/us"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 892889,
+          "bytes": 893795,
           "final": "https://www.adidas.com/us"
         },
         "perplexity_user": {
@@ -284,12 +284,12 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 892890,
+          "bytes": 893795,
           "final": "https://www.adidas.com/us"
         },
         "script": {
           "status": 403,
-          "bytes": 3369,
+          "bytes": 3368,
           "final": "https://www.adidas.com/"
         }
       },
@@ -306,32 +306,32 @@
       "url": "https://www.advanceautoparts.com/",
       "identities": {
         "browser": {
-          "status": 200,
+          "status": 0,
           "bytes": 0,
           "final": "https://www.advanceautoparts.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 464968,
+          "bytes": 470523,
           "final": "https://shop.advanceautoparts.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 464969,
+          "bytes": 465605,
           "final": "https://shop.advanceautoparts.com/"
         },
         "perplexity_user": {
-          "status": 0,
+          "status": 200,
           "bytes": 0,
           "final": "https://www.advanceautoparts.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 463803,
+          "bytes": 465604,
           "final": "https://shop.advanceautoparts.com/"
         },
         "script": {
-          "status": 0,
+          "status": 200,
           "bytes": 0,
           "final": "https://www.advanceautoparts.com/"
         }
@@ -340,19 +340,8 @@
         "error": "empty",
         "blocked": []
       },
-      "verdict": "refuses_agents",
-      "control_status": 200,
-      "refused": [
-        "perplexity_user"
-      ],
-      "differs": [],
-      "notice": {
-        "barred_in_robots": [],
-        "said_no_but_serves": [],
-        "refuses_without_notice": [
-          "perplexity_user"
-        ]
-      }
+      "verdict": "not_comparable",
+      "control_status": 0
     },
     {
       "host": "agoda.com",
@@ -361,32 +350,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 247904,
+          "bytes": 254231,
           "final": "https://www.agoda.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 247432,
+          "bytes": 250654,
           "final": "https://www.agoda.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 253896,
+          "bytes": 251476,
           "final": "https://www.agoda.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 253777,
+          "bytes": 253415,
           "final": "https://www.agoda.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 253091,
+          "bytes": 256233,
           "final": "https://www.agoda.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 252863,
+          "bytes": 256466,
           "final": "https://www.agoda.com/"
         }
       },
@@ -411,32 +400,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 672331,
+          "bytes": 696896,
           "final": "https://www.airbnb.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 704282,
+          "bytes": 735402,
           "final": "https://www.airbnb.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1187391,
+          "bytes": 1154862,
           "final": "https://www.airbnb.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 368,
+          "bytes": 366,
           "final": "https://www.airbnb.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 704460,
+          "bytes": 735264,
           "final": "https://www.airbnb.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 734360,
+          "bytes": 706837,
           "final": "https://www.airbnb.com/"
         }
       },
@@ -477,8 +466,8 @@
           "claude_user"
         ],
         "bytes": {
-          "browser": 663938,
-          "claude_user": 1020142
+          "browser": 682297,
+          "claude_user": 1167429
         }
       }
     },
@@ -499,7 +488,7 @@
         },
         "claude_user": {
           "status": 403,
-          "bytes": 369,
+          "bytes": 371,
           "final": "https://www.airfrance.com/"
         },
         "perplexity_user": {
@@ -509,7 +498,7 @@
         },
         "gptbot": {
           "status": 403,
-          "bytes": 369,
+          "bytes": 371,
           "final": "https://www.airfrance.com/"
         },
         "script": {
@@ -532,32 +521,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 391147,
+          "bytes": 391159,
           "final": "https://www.alaskaair.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 383687,
+          "bytes": 391159,
           "final": "https://www.alaskaair.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 391147,
+          "bytes": 383699,
           "final": "https://www.alaskaair.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 391147,
+          "bytes": 383699,
           "final": "https://www.alaskaair.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 287177,
+          "bytes": 287189,
           "final": "https://www.alaskaair.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 383687,
+          "bytes": 383699,
           "final": "https://www.alaskaair.com/"
         }
       },
@@ -584,8 +573,8 @@
           "gptbot"
         ],
         "bytes": {
-          "browser": 383687,
-          "gptbot": 287177
+          "browser": 383699,
+          "gptbot": 287189
         }
       }
     },
@@ -709,7 +698,7 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 372797,
+          "bytes": 649011,
           "final": "https://www.amazon.com/"
         },
         "chatgpt_user": {
@@ -723,8 +712,8 @@
           "final": "https://www.amazon.com/"
         },
         "perplexity_user": {
-          "status": 200,
-          "bytes": 2160,
+          "status": 503,
+          "bytes": 2671,
           "final": "https://www.amazon.com/"
         },
         "gptbot": {
@@ -758,6 +747,7 @@
       "refused": [
         "chatgpt_user",
         "claude_user",
+        "perplexity_user",
         "gptbot"
       ],
       "differs": [],
@@ -774,20 +764,8 @@
           "Perplexity-User",
           "ChatGPT-User"
         ],
-        "said_no_but_serves": [
-          "perplexity_user"
-        ],
+        "said_no_but_serves": [],
         "refuses_without_notice": []
-      },
-      "difference_recheck": {
-        "proposed": [
-          "perplexity_user"
-        ],
-        "held": [],
-        "bytes": {
-          "browser": 2161,
-          "perplexity_user": 2161
-        }
       }
     },
     {
@@ -797,37 +775,37 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 5663,
+          "bytes": 5664,
           "final": "https://www.amctheatres.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 5663,
+          "bytes": 5664,
           "final": "https://www.amctheatres.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 5663,
+          "bytes": 5664,
           "final": "https://www.amctheatres.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 5663,
+          "bytes": 5664,
           "final": "https://www.amctheatres.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 5663,
+          "bytes": 5664,
           "final": "https://www.amctheatres.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 5663,
+          "bytes": 5664,
           "final": "https://www.amctheatres.com/"
         }
       },
       "robots": {
-        "error": "empty",
+        "error": null,
         "blocked": []
       },
       "verdict": "not_comparable",
@@ -840,7 +818,7 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 1903,
+          "bytes": 1904,
           "final": "https://www.amtrak.com/"
         },
         "chatgpt_user": {
@@ -855,7 +833,7 @@
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 1903,
+          "bytes": 1904,
           "final": "https://www.amtrak.com/"
         },
         "gptbot": {
@@ -865,7 +843,7 @@
         },
         "script": {
           "status": 403,
-          "bytes": 1903,
+          "bytes": 1904,
           "final": "https://www.amtrak.com/"
         }
       },
@@ -883,32 +861,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 5200,
+          "bytes": 5201,
           "final": "https://www.angi.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 4542,
+          "bytes": 4543,
           "final": "https://www.angi.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 4542,
+          "bytes": 4543,
           "final": "https://www.angi.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 4542,
+          "bytes": 4543,
           "final": "https://www.angi.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 4542,
+          "bytes": 4543,
           "final": "https://www.angi.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 4542,
+          "bytes": 4543,
           "final": "https://www.angi.com/"
         }
       },
@@ -931,12 +909,12 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 78270,
+          "bytes": 78230,
           "final": "https://www.apartments.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 78513,
+          "bytes": 78290,
           "final": "https://www.apartments.com/"
         },
         "perplexity_user": {
@@ -969,32 +947,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 5264,
+          "bytes": 5262,
           "final": "https://www.aritzia.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 5254,
+          "bytes": 5252,
           "final": "https://www.aritzia.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 5365,
+          "bytes": 5364,
           "final": "https://www.aritzia.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 5375,
+          "bytes": 5377,
           "final": "https://www.aritzia.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 5232,
+          "bytes": 5239,
           "final": "https://www.aritzia.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 5110,
+          "bytes": 5117,
           "final": "https://www.aritzia.com/"
         }
       },
@@ -1072,17 +1050,17 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 363990,
+          "bytes": 363991,
           "final": "https://www.asos.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 363989,
+          "bytes": 363993,
           "final": "https://www.asos.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 363990,
+          "bytes": 363992,
           "final": "https://www.asos.com/"
         },
         "perplexity_user": {
@@ -1092,7 +1070,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 363989,
+          "bytes": 363992,
           "final": "https://www.asos.com/"
         },
         "script": {
@@ -1131,12 +1109,12 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 555576,
+          "bytes": 546504,
           "final": "https://www.autotrader.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 555546,
+          "bytes": 546474,
           "final": "https://www.autotrader.com/"
         },
         "perplexity_user": {
@@ -1146,7 +1124,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 555395,
+          "bytes": 546323,
           "final": "https://www.autotrader.com/"
         },
         "script": {
@@ -1185,9 +1163,9 @@
         ],
         "bytes": {
           "browser": 3762,
-          "chatgpt_user": 555576,
-          "claude_user": 555546,
-          "gptbot": 555395
+          "chatgpt_user": 546504,
+          "claude_user": 546474,
+          "gptbot": 546323
         }
       }
     },
@@ -1241,32 +1219,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 797011,
+          "bytes": 802920,
           "final": "https://www.avis.com/en/home"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 797011,
+          "bytes": 802920,
           "final": "https://www.avis.com/en/home"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 797011,
+          "bytes": 802920,
           "final": "https://www.avis.com/en/home"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 797011,
+          "bytes": 802920,
           "final": "https://www.avis.com/en/home"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 797011,
+          "bytes": 802920,
           "final": "https://www.avis.com/en/home"
         },
         "script": {
           "status": 200,
-          "bytes": 797011,
+          "bytes": 802920,
           "final": "https://www.avis.com/en/home"
         }
       },
@@ -1291,32 +1269,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 154271,
+          "bytes": 154272,
           "final": "https://www.axs.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 154271,
+          "bytes": 154272,
           "final": "https://www.axs.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 154271,
+          "bytes": 154272,
           "final": "https://www.axs.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 154271,
+          "bytes": 154272,
           "final": "https://www.axs.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 154271,
+          "bytes": 154272,
           "final": "https://www.axs.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 154271,
+          "bytes": 154272,
           "final": "https://www.axs.com/"
         }
       },
@@ -1334,32 +1312,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 690876,
+          "bytes": 689305,
           "final": "https://bananarepublic.gap.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 193580,
+          "bytes": 174986,
           "final": "https://bananarepublic.gap.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 193580,
+          "bytes": 174986,
           "final": "https://bananarepublic.gap.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 193731,
+          "bytes": 175137,
           "final": "https://bananarepublic.gap.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 193580,
+          "bytes": 174986,
           "final": "https://bananarepublic.gap.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 682611,
+          "bytes": 680598,
           "final": "https://bananarepublic.gap.com/"
         }
       },
@@ -1395,11 +1373,11 @@
           "gptbot"
         ],
         "bytes": {
-          "browser": 690938,
-          "chatgpt_user": 193580,
-          "claude_user": 193580,
-          "perplexity_user": 193731,
-          "gptbot": 193580
+          "browser": 689275,
+          "chatgpt_user": 174986,
+          "claude_user": 174986,
+          "perplexity_user": 175137,
+          "gptbot": 174986
         }
       }
     },
@@ -1410,32 +1388,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 7667578,
+          "bytes": 7836521,
           "final": "https://www.barnesandnoble.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 7666048,
+          "bytes": 7667534,
           "final": "https://www.barnesandnoble.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 7666048,
+          "bytes": 7668259,
           "final": "https://www.barnesandnoble.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 7666048,
+          "bytes": 7668437,
           "final": "https://www.barnesandnoble.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 7666047,
+          "bytes": 7667534,
           "final": "https://www.barnesandnoble.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 7666048,
+          "bytes": 7667534,
           "final": "https://www.barnesandnoble.com/"
         }
       },
@@ -1465,7 +1443,7 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1003915,
+          "bytes": 1006873,
           "final": "https://www.belk.com/"
         },
         "claude_user": {
@@ -1475,12 +1453,12 @@
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 1003915,
+          "bytes": 1006873,
           "final": "https://www.belk.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1003915,
+          "bytes": 1006873,
           "final": "https://www.belk.com/"
         },
         "script": {
@@ -1508,12 +1486,12 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1443589,
+          "bytes": 1498537,
           "final": "https://www.bestbuy.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 613764,
+          "bytes": 614295,
           "final": "https://www.bestbuy.com/"
         },
         "perplexity_user": {
@@ -1523,12 +1501,12 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1443589,
+          "bytes": 1498537,
           "final": "https://www.bestbuy.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 369,
+          "bytes": 367,
           "final": "https://www.bestbuy.com/"
         }
       },
@@ -1555,9 +1533,9 @@
           "final": "https://www.bestwestern.com/"
         },
         "claude_user": {
-          "status": 403,
-          "bytes": 2253,
-          "final": "https://www.bestwestern.com/"
+          "status": 200,
+          "bytes": 288873,
+          "final": "https://www.bestwestern.com/en-us"
         },
         "perplexity_user": {
           "status": 403,
@@ -1589,32 +1567,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 5228,
+          "bytes": 5227,
           "final": "https://www.bhphotovideo.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 181838,
+          "bytes": 181997,
           "final": "https://www.bhphotovideo.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 5344,
+          "bytes": 5340,
           "final": "https://www.bhphotovideo.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 5356,
+          "bytes": 5354,
           "final": "https://www.bhphotovideo.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 181838,
+          "bytes": 181997,
           "final": "https://www.bhphotovideo.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 5096,
+          "bytes": 5093,
           "final": "https://www.bhphotovideo.com/"
         }
       },
@@ -1632,32 +1610,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 12224,
+          "bytes": 12225,
           "final": "https://www.bloomingdales.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1293368,
+          "bytes": 1293748,
           "final": "https://www.bloomingdales.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1293074,
+          "bytes": 1291177,
           "final": "https://www.bloomingdales.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 12236,
+          "bytes": 12237,
           "final": "https://www.bloomingdales.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1293368,
+          "bytes": 1291174,
           "final": "https://www.bloomingdales.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 12224,
+          "bytes": 12225,
           "final": "https://www.bloomingdales.com/"
         }
       },
@@ -1675,32 +1653,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 1521771,
+          "bytes": 1524863,
           "final": "https://www.boohoo.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1521771,
+          "bytes": 1524863,
           "final": "https://www.boohoo.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1521771,
+          "bytes": 1524863,
           "final": "https://www.boohoo.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 1521771,
+          "bytes": 1524863,
           "final": "https://www.boohoo.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1521771,
+          "bytes": 1524863,
           "final": "https://www.boohoo.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 1521771,
+          "bytes": 1524863,
           "final": "https://www.boohoo.com/"
         }
       },
@@ -1730,7 +1708,7 @@
         },
         "chatgpt_user": {
           "status": 202,
-          "bytes": 8854,
+          "bytes": 8859,
           "final": "https://www.booking.com/"
         },
         "claude_user": {
@@ -1745,7 +1723,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 545977,
+          "bytes": 547465,
           "final": "https://www.booking.com/"
         },
         "script": {
@@ -1777,8 +1755,8 @@
           "gptbot"
         ],
         "bytes": {
-          "browser": 8859,
-          "gptbot": 543488
+          "browser": 8854,
+          "gptbot": 597291
         }
       }
     },
@@ -1789,32 +1767,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 294913,
+          "bytes": 294912,
           "final": "https://www.britishairways.com/travel/home/public/en_us/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 294906,
+          "bytes": 294962,
           "final": "https://www.britishairways.com/travel/home/public/en_us/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 294906,
+          "bytes": 294914,
           "final": "https://www.britishairways.com/travel/home/public/en_us/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 294961,
+          "bytes": 294907,
           "final": "https://www.britishairways.com/travel/home/public/en_us/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 294913,
+          "bytes": 294962,
           "final": "https://www.britishairways.com/travel/home/public/en_us/"
         },
         "script": {
           "status": 200,
-          "bytes": 294961,
+          "bytes": 294912,
           "final": "https://www.britishairways.com/travel/home/public/en_us/"
         }
       },
@@ -1865,7 +1843,7 @@
         "script": {
           "status": 200,
           "bytes": 450162,
-          "final": "https://www.budget.com/en/home"
+          "final": "https://www.budget.com/en/home?x-target=euwest-30"
         }
       },
       "robots": {
@@ -1964,7 +1942,7 @@
         },
         "script": {
           "status": 200,
-          "bytes": 923299,
+          "bytes": 921741,
           "final": "https://www.cargurus.com/"
         }
       },
@@ -1982,27 +1960,27 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 525538,
+          "bytes": 525539,
           "final": "https://www.carmax.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 749514,
+          "bytes": 759552,
           "final": "https://www.carmax.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 749514,
+          "bytes": 759552,
           "final": "https://www.carmax.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 749514,
+          "bytes": 759550,
           "final": "https://www.carmax.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 749514,
+          "bytes": 759551,
           "final": "https://www.carmax.com/"
         },
         "script": {
@@ -2044,10 +2022,10 @@
         ],
         "bytes": {
           "browser": 525538,
-          "chatgpt_user": 749514,
-          "claude_user": 749514,
-          "perplexity_user": 749514,
-          "gptbot": 749514
+          "chatgpt_user": 759551,
+          "claude_user": 759551,
+          "perplexity_user": 759551,
+          "gptbot": 759551
         }
       }
     },
@@ -2058,17 +2036,17 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 905586,
+          "bytes": 877994,
           "final": "https://www.carvana.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 5238,
+          "bytes": 5239,
           "final": "https://www.carvana.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 5347,
+          "bytes": 5350,
           "final": "https://www.carvana.com/"
         },
         "perplexity_user": {
@@ -2078,7 +2056,7 @@
         },
         "gptbot": {
           "status": 403,
-          "bytes": 5222,
+          "bytes": 5221,
           "final": "https://www.carvana.com/"
         },
         "script": {
@@ -2118,32 +2096,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 411573,
+          "bytes": 412070,
           "final": "https://caviar.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 411573,
+          "bytes": 412070,
           "final": "https://caviar.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 411573,
+          "bytes": 412070,
           "final": "https://caviar.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 411573,
+          "bytes": 412070,
           "final": "https://caviar.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 411573,
+          "bytes": 412070,
           "final": "https://caviar.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 411573,
+          "bytes": 412070,
           "final": "https://caviar.com/"
         }
       },
@@ -2168,32 +2146,32 @@
       "identities": {
         "browser": {
           "status": 429,
-          "bytes": 27327,
+          "bytes": 27358,
           "final": "https://www.cheaptickets.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1291398,
+          "bytes": 1297108,
           "final": "https://www.cheaptickets.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1291219,
+          "bytes": 1297053,
           "final": "https://www.cheaptickets.com/"
         },
         "perplexity_user": {
           "status": 429,
-          "bytes": 27312,
+          "bytes": 27351,
           "final": "https://www.cheaptickets.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1291056,
+          "bytes": 1296701,
           "final": "https://www.cheaptickets.com/"
         },
         "script": {
           "status": 429,
-          "bytes": 27211,
+          "bytes": 27238,
           "final": "https://www.cheaptickets.com/"
         }
       },
@@ -2211,7 +2189,7 @@
       "identities": {
         "browser": {
           "status": 429,
-          "bytes": 666,
+          "bytes": 667,
           "final": "https://www.chewy.com/"
         },
         "chatgpt_user": {
@@ -2226,7 +2204,7 @@
         },
         "perplexity_user": {
           "status": 429,
-          "bytes": 661,
+          "bytes": 662,
           "final": "https://www.chewy.com/"
         },
         "gptbot": {
@@ -2236,7 +2214,7 @@
         },
         "script": {
           "status": 403,
-          "bytes": 65839,
+          "bytes": 65838,
           "final": "https://www.chewy.com/"
         }
       },
@@ -2259,7 +2237,7 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 3179890,
+          "bytes": 3181874,
           "final": "https://www.choicehotels.com/"
         },
         "claude_user": {
@@ -2274,7 +2252,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 3179889,
+          "bytes": 3181874,
           "final": "https://www.choicehotels.com/"
         },
         "script": {
@@ -2297,32 +2275,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 501971,
+          "bytes": 717978,
           "final": "https://www.compass.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 501886,
+          "bytes": 702353,
           "final": "https://www.compass.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 501883,
+          "bytes": 717890,
           "final": "https://www.compass.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 501889,
+          "bytes": 717896,
           "final": "https://www.compass.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 501880,
+          "bytes": 702347,
           "final": "https://www.compass.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 501889,
+          "bytes": 717896,
           "final": "https://www.compass.com/"
         }
       },
@@ -2397,32 +2375,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 370,
+          "bytes": 368,
           "final": "https://www.converse.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 824685,
+          "bytes": 824764,
           "final": "https://www.converse.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 824685,
+          "bytes": 824764,
           "final": "https://www.converse.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 370,
+          "bytes": 368,
           "final": "https://www.converse.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 824685,
+          "bytes": 824764,
           "final": "https://www.converse.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 370,
+          "bytes": 368,
           "final": "https://www.converse.com/"
         }
       },
@@ -2440,22 +2418,22 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 363,
+          "bytes": 365,
           "final": "https://www.cos.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 51339,
+          "bytes": 51340,
           "final": "https://www.cos.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 493716,
+          "bytes": 493494,
           "final": "https://www.cos.com/en-us"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 361,
+          "bytes": 365,
           "final": "https://www.cos.com/"
         },
         "gptbot": {
@@ -2465,7 +2443,7 @@
         },
         "script": {
           "status": 403,
-          "bytes": 363,
+          "bytes": 365,
           "final": "https://www.cos.com/"
         }
       },
@@ -2483,32 +2461,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 3635096,
+          "bytes": 3634748,
           "final": "https://www.costco.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 3634516,
+          "bytes": 3634748,
           "final": "https://www.costco.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 3635986,
+          "bytes": 3634748,
           "final": "https://www.costco.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 3634516,
+          "bytes": 3634748,
           "final": "https://www.costco.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 3634516,
+          "bytes": 3634748,
           "final": "https://www.costco.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 3635096,
+          "bytes": 3634748,
           "final": "https://www.costco.com/"
         }
       },
@@ -2538,27 +2516,27 @@
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 5236,
+          "bytes": 5240,
           "final": "https://www.costplusdrugs.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 5344,
+          "bytes": 5352,
           "final": "https://www.costplusdrugs.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 5359,
+          "bytes": 5361,
           "final": "https://www.costplusdrugs.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 5222,
+          "bytes": 5221,
           "final": "https://www.costplusdrugs.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 5098,
+          "bytes": 5103,
           "final": "https://www.costplusdrugs.com/"
         }
       },
@@ -2593,33 +2571,33 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 61134,
-          "final": "https://www.craigslist.org/area/desmoines"
+          "bytes": 60967,
+          "final": "https://www.craigslist.org/area/phoenix"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 61134,
-          "final": "https://www.craigslist.org/area/desmoines"
+          "bytes": 60967,
+          "final": "https://www.craigslist.org/area/phoenix"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 61134,
-          "final": "https://www.craigslist.org/area/desmoines"
+          "bytes": 60967,
+          "final": "https://www.craigslist.org/area/phoenix"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 61134,
-          "final": "https://www.craigslist.org/area/desmoines"
+          "bytes": 60967,
+          "final": "https://www.craigslist.org/area/phoenix"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 61134,
-          "final": "https://www.craigslist.org/area/desmoines"
+          "bytes": 60967,
+          "final": "https://www.craigslist.org/area/phoenix"
         },
         "script": {
           "status": 200,
-          "bytes": 61134,
-          "final": "https://www.craigslist.org/area/desmoines"
+          "bytes": 60967,
+          "final": "https://www.craigslist.org/area/phoenix"
         }
       },
       "robots": {
@@ -2643,32 +2621,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 694,
+          "bytes": 696,
           "final": "https://www.crateandbarrel.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 955372,
+          "bytes": 940313,
           "final": "https://www.crateandbarrel.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 955832,
+          "bytes": 940432,
           "final": "https://www.crateandbarrel.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 694,
+          "bytes": 696,
           "final": "https://www.crateandbarrel.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 955372,
+          "bytes": 940313,
           "final": "https://www.crateandbarrel.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 694,
+          "bytes": 696,
           "final": "https://www.crateandbarrel.com/"
         }
       },
@@ -2686,32 +2664,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 948972,
+          "bytes": 948563,
           "final": "https://www.crocs.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 948972,
+          "bytes": 948563,
           "final": "https://www.crocs.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 948972,
+          "bytes": 948563,
           "final": "https://www.crocs.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 948972,
+          "bytes": 948563,
           "final": "https://www.crocs.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 948972,
+          "bytes": 948563,
           "final": "https://www.crocs.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 948972,
+          "bytes": 948563,
           "final": "https://www.crocs.com/"
         }
       },
@@ -2736,17 +2714,17 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 451,
+          "bytes": 449,
           "final": "https://www.cvs.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 34644390,
+          "bytes": 20324698,
           "final": "https://www.cvs.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 34644390,
+          "bytes": 28619060,
           "final": "https://www.cvs.com/"
         },
         "perplexity_user": {
@@ -2756,12 +2734,12 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 34644390,
+          "bytes": 29860207,
           "final": "https://www.cvs.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 34644535,
+          "bytes": 20164682,
           "final": "https://www.cvs.com/"
         }
       },
@@ -2829,32 +2807,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 8360,
+          "bytes": 8368,
           "final": "https://www.delta.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 8212,
+          "bytes": 8220,
           "final": "https://www.delta.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 8212,
+          "bytes": 8220,
           "final": "https://www.delta.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 8362,
+          "bytes": 8370,
           "final": "https://www.delta.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 8212,
+          "bytes": 8220,
           "final": "https://www.delta.com/"
         },
         "script": {
           "status": 444,
-          "bytes": 189,
+          "bytes": 188,
           "final": "https://www.delta.com/"
         }
       },
@@ -2879,32 +2857,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 24849,
+          "bytes": 24850,
           "final": "https://www.depop.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 24849,
+          "bytes": 24850,
           "final": "https://www.depop.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 24849,
+          "bytes": 24850,
           "final": "https://www.depop.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 24849,
+          "bytes": 24850,
           "final": "https://www.depop.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 24849,
+          "bytes": 24850,
           "final": "https://www.depop.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 24849,
+          "bytes": 24850,
           "final": "https://www.depop.com/"
         }
       },
@@ -2922,32 +2900,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 1439,
+          "bytes": 1440,
           "final": "https://www.dickssportinggoods.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 365053,
+          "bytes": 364867,
           "final": "https://www.dickssportinggoods.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 365053,
+          "bytes": 364867,
           "final": "https://www.dickssportinggoods.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 1439,
+          "bytes": 1440,
           "final": "https://www.dickssportinggoods.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 365053,
+          "bytes": 364867,
           "final": "https://www.dickssportinggoods.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 1439,
+          "bytes": 1440,
           "final": "https://www.dickssportinggoods.com/"
         }
       },
@@ -2970,12 +2948,12 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 487570,
+          "bytes": 486317,
           "final": "https://www.dillards.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 487570,
+          "bytes": 486317,
           "final": "https://www.dillards.com/"
         },
         "perplexity_user": {
@@ -2985,12 +2963,12 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 487570,
+          "bytes": 486317,
           "final": "https://www.dillards.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 487723,
+          "bytes": 486470,
           "final": "https://www.dillards.com/"
         }
       },
@@ -3024,9 +3002,9 @@
         ],
         "bytes": {
           "browser": 378,
-          "chatgpt_user": 487570,
-          "claude_user": 487569,
-          "gptbot": 487570
+          "chatgpt_user": 486317,
+          "claude_user": 486317,
+          "gptbot": 486317
         }
       }
     },
@@ -3037,32 +3015,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 5261,
+          "bytes": 5260,
           "final": "https://www.doordash.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 5264,
+          "bytes": 5263,
           "final": "https://www.doordash.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 5372,
+          "bytes": 5374,
           "final": "https://www.doordash.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 5383,
+          "bytes": 5386,
           "final": "https://www.doordash.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 5241,
+          "bytes": 5244,
           "final": "https://www.doordash.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 5129,
+          "bytes": 5128,
           "final": "https://www.doordash.com/"
         }
       },
@@ -3080,32 +3058,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 4470544,
+          "bytes": 4466844,
           "final": "https://www.easyjet.com/en/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 4470544,
+          "bytes": 4466844,
           "final": "https://www.easyjet.com/en/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 4470544,
+          "bytes": 4466844,
           "final": "https://www.easyjet.com/en/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 4470544,
+          "bytes": 4466844,
           "final": "https://www.easyjet.com/en/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 4470544,
+          "bytes": 4466844,
           "final": "https://www.easyjet.com/en/"
         },
         "script": {
           "status": 200,
-          "bytes": 4470544,
+          "bytes": 4466844,
           "final": "https://www.easyjet.com/en/"
         }
       },
@@ -3130,17 +3108,17 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 1740,
+          "bytes": 1739,
           "final": "https://www.ebay.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 522684,
+          "bytes": 518409,
           "final": "https://www.ebay.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 522705,
+          "bytes": 518401,
           "final": "https://www.ebay.com/"
         },
         "perplexity_user": {
@@ -3150,7 +3128,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 523254,
+          "bytes": 518951,
           "final": "https://www.ebay.com/"
         },
         "script": {
@@ -3182,17 +3160,17 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 16124,
+          "bytes": 16125,
           "final": "https://www.edmunds.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 315914,
+          "bytes": 314700,
           "final": "https://www.edmunds.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 315914,
+          "bytes": 314700,
           "final": "https://www.edmunds.com/"
         },
         "perplexity_user": {
@@ -3202,7 +3180,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 331259,
+          "bytes": 332733,
           "final": "https://www.edmunds.com/"
         },
         "script": {
@@ -3225,12 +3203,12 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 91067,
+          "bytes": 91068,
           "final": "https://www.edreams.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 91068,
+          "bytes": 91067,
           "final": "https://www.edreams.com/"
         },
         "claude_user": {
@@ -3240,7 +3218,7 @@
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 91067,
+          "bytes": 91068,
           "final": "https://www.edreams.com/"
         },
         "gptbot": {
@@ -3280,22 +3258,22 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 637541,
+          "bytes": 637500,
           "final": "https://www.emirates.com/us/english/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 637541,
+          "bytes": 637500,
           "final": "https://www.emirates.com/us/english/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 5891,
-          "final": "https://www.emirates.com/error/accessrestricted.html?refid=18.9751c317.1797388010.23360e10"
+          "bytes": 5890,
+          "final": "https://www.emirates.com/error/accessrestricted.html?refid=18.cfa6dc17.1797441709.5b9fcd2"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 637541,
+          "bytes": 637501,
           "final": "https://www.emirates.com/us/english/"
         },
         "script": {
@@ -3318,32 +3296,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 372,
+          "bytes": 370,
           "final": "https://www.enterprise.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 711518,
+          "bytes": 711517,
           "final": "https://www.enterprise.com/en/home.html"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 711518,
+          "bytes": 711517,
           "final": "https://www.enterprise.com/en/home.html"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 372,
+          "bytes": 370,
           "final": "https://www.enterprise.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 711518,
+          "bytes": 711517,
           "final": "https://www.enterprise.com/en/home.html"
         },
         "script": {
           "status": 403,
-          "bytes": 372,
+          "bytes": 370,
           "final": "https://www.enterprise.com/"
         }
       },
@@ -3404,32 +3382,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 193198,
+          "bytes": 238925,
           "final": "https://www.eventbrite.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 239024,
+          "bytes": 238940,
           "final": "https://www.eventbrite.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 239024,
+          "bytes": 238940,
           "final": "https://www.eventbrite.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 239024,
+          "bytes": 238940,
           "final": "https://www.eventbrite.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 239024,
+          "bytes": 238940,
           "final": "https://www.eventbrite.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 239024,
+          "bytes": 238940,
           "final": "https://www.eventbrite.com/"
         }
       },
@@ -3445,22 +3423,6 @@
         "barred_in_robots": [],
         "said_no_but_serves": [],
         "refuses_without_notice": []
-      },
-      "difference_recheck": {
-        "proposed": [
-          "chatgpt_user",
-          "claude_user",
-          "perplexity_user",
-          "gptbot"
-        ],
-        "held": [],
-        "bytes": {
-          "browser": 229878,
-          "chatgpt_user": 239024,
-          "claude_user": 239024,
-          "perplexity_user": 239024,
-          "gptbot": 239024
-        }
       }
     },
     {
@@ -3470,32 +3432,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 906071,
+          "bytes": 906534,
           "final": "https://www.everlane.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 907413,
+          "bytes": 906534,
           "final": "https://www.everlane.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 906071,
+          "bytes": 906534,
           "final": "https://www.everlane.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 906071,
+          "bytes": 906534,
           "final": "https://www.everlane.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 906071,
+          "bytes": 906534,
           "final": "https://www.everlane.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 906071,
+          "bytes": 906534,
           "final": "https://www.everlane.com/"
         }
       },
@@ -3520,32 +3482,32 @@
       "identities": {
         "browser": {
           "status": 429,
-          "bytes": 27614,
+          "bytes": 27653,
           "final": "https://www.expedia.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 961329,
+          "bytes": 960973,
           "final": "https://www.expedia.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 961166,
+          "bytes": 961138,
           "final": "https://www.expedia.com/"
         },
         "perplexity_user": {
           "status": 429,
-          "bytes": 27606,
+          "bytes": 27632,
           "final": "https://www.expedia.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 961344,
+          "bytes": 960978,
           "final": "https://www.expedia.com/"
         },
         "script": {
           "status": 429,
-          "bytes": 27508,
+          "bytes": 27545,
           "final": "https://www.expedia.com/"
         }
       },
@@ -3563,7 +3525,7 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 303415,
+          "bytes": 303416,
           "final": "https://www.express-scripts.com/"
         },
         "chatgpt_user": {
@@ -3578,7 +3540,7 @@
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 303416,
+          "bytes": 303415,
           "final": "https://www.express-scripts.com/"
         },
         "gptbot": {
@@ -3588,7 +3550,7 @@
         },
         "script": {
           "status": 200,
-          "bytes": 303414,
+          "bytes": 303416,
           "final": "https://www.express-scripts.com/"
         }
       },
@@ -3623,7 +3585,7 @@
         },
         "claude_user": {
           "status": 200,
-          "bytes": 46188,
+          "bytes": 46187,
           "final": "https://www.express.com/"
         },
         "perplexity_user": {
@@ -3633,7 +3595,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 46188,
+          "bytes": 46187,
           "final": "https://www.express.com/"
         },
         "script": {
@@ -3656,32 +3618,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 255254,
+          "bytes": 256768,
           "final": "https://www.fandango.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 255254,
+          "bytes": 256768,
           "final": "https://www.fandango.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 255254,
+          "bytes": 256768,
           "final": "https://www.fandango.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 255254,
+          "bytes": 256768,
           "final": "https://www.fandango.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 255254,
+          "bytes": 256768,
           "final": "https://www.fandango.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 255254,
+          "bytes": 256768,
           "final": "https://www.fandango.com/"
         }
       },
@@ -3706,32 +3668,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 368,
+          "bytes": 370,
           "final": "https://www.farfetch.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 461158,
+          "bytes": 461218,
           "final": "https://www.farfetch.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 461159,
+          "bytes": 461219,
           "final": "https://www.farfetch.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 368,
+          "bytes": 370,
           "final": "https://www.farfetch.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 461158,
+          "bytes": 461218,
           "final": "https://www.farfetch.com/"
         },
         "script": {
-          "status": 0,
-          "bytes": 0,
+          "status": 403,
+          "bytes": 370,
           "final": "https://www.farfetch.com/"
         }
       },
@@ -3749,32 +3711,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 1215386,
+          "bytes": 1369868,
           "final": "https://www.fashionnova.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1215369,
+          "bytes": 1369588,
           "final": "https://www.fashionnova.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1215379,
+          "bytes": 1369598,
           "final": "https://www.fashionnova.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 1215387,
+          "bytes": 1369606,
           "final": "https://www.fashionnova.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1215347,
+          "bytes": 1369566,
           "final": "https://www.fashionnova.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 1215286,
+          "bytes": 1369505,
           "final": "https://www.fashionnova.com/"
         }
       },
@@ -3799,32 +3761,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 35889,
+          "bytes": 35890,
           "final": "https://www.fiverr.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 35889,
+          "bytes": 35890,
           "final": "https://www.fiverr.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 35889,
+          "bytes": 35890,
           "final": "https://www.fiverr.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 35889,
+          "bytes": 35890,
           "final": "https://www.fiverr.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 35889,
+          "bytes": 35890,
           "final": "https://www.fiverr.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 35889,
+          "bytes": 35890,
           "final": "https://www.fiverr.com/"
         }
       },
@@ -3842,32 +3804,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 1076504,
+          "bytes": 1011510,
           "final": "https://www.footlocker.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1076504,
+          "bytes": 1011510,
           "final": "https://www.footlocker.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1076504,
+          "bytes": 1011510,
           "final": "https://www.footlocker.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 1076504,
+          "bytes": 1011510,
           "final": "https://www.footlocker.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1076504,
+          "bytes": 1011510,
           "final": "https://www.footlocker.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 1076504,
+          "bytes": 1011510,
           "final": "https://www.footlocker.com/"
         }
       },
@@ -3892,32 +3854,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 373,
+          "bytes": 371,
           "final": "https://www.freshdirect.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1851443,
+          "bytes": 1784425,
           "final": "https://www.freshdirect.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1849582,
+          "bytes": 1783984,
           "final": "https://www.freshdirect.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 373,
+          "bytes": 371,
           "final": "https://www.freshdirect.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1849540,
+          "bytes": 1783917,
           "final": "https://www.freshdirect.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 373,
+          "bytes": 371,
           "final": "https://www.freshdirect.com/"
         }
       },
@@ -3935,32 +3897,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 67077,
+          "bytes": 67004,
           "final": "https://frontier.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 66928,
+          "bytes": 66855,
           "final": "https://frontier.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 66928,
+          "bytes": 66855,
           "final": "https://frontier.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 67077,
+          "bytes": 67004,
           "final": "https://frontier.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 66928,
+          "bytes": 66855,
           "final": "https://frontier.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 67077,
+          "bytes": 67004,
           "final": "https://frontier.com/"
         }
       },
@@ -3985,32 +3947,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 1770470,
+          "bytes": 1769445,
           "final": "https://www.gamestop.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1770429,
+          "bytes": 1769531,
           "final": "https://www.gamestop.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1770472,
+          "bytes": 1769404,
           "final": "https://www.gamestop.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 1770429,
+          "bytes": 1769445,
           "final": "https://www.gamestop.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1770429,
+          "bytes": 1769404,
           "final": "https://www.gamestop.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 1770470,
+          "bytes": 1769531,
           "final": "https://www.gamestop.com/"
         }
       },
@@ -4035,32 +3997,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 2671432,
+          "bytes": 2753212,
           "final": "https://gametime.co/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 2670606,
+          "bytes": 2753197,
           "final": "https://gametime.co/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 2671406,
+          "bytes": 2753184,
           "final": "https://gametime.co/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 2671533,
+          "bytes": 2753333,
           "final": "https://gametime.co/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 2670553,
+          "bytes": 2752297,
           "final": "https://gametime.co/"
         },
         "script": {
           "status": 200,
-          "bytes": 2671203,
+          "bytes": 2753074,
           "final": "https://gametime.co/"
         }
       },
@@ -4085,7 +4047,7 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 839490,
+          "bytes": 840014,
           "final": "https://www.gap.com/"
         },
         "chatgpt_user": {
@@ -4110,7 +4072,7 @@
         },
         "script": {
           "status": 200,
-          "bytes": 832312,
+          "bytes": 831885,
           "final": "https://www.gap.com/"
         }
       },
@@ -4146,7 +4108,7 @@
           "gptbot"
         ],
         "bytes": {
-          "browser": 839489,
+          "browser": 840048,
           "chatgpt_user": 271655,
           "claude_user": 271655,
           "perplexity_user": 271799,
@@ -4161,32 +4123,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 99266,
+          "bytes": 99268,
           "final": "https://www.getyourguide.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 99266,
+          "bytes": 99268,
           "final": "https://www.getyourguide.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 99266,
+          "bytes": 99268,
           "final": "https://www.getyourguide.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 99266,
+          "bytes": 99268,
           "final": "https://www.getyourguide.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 99266,
+          "bytes": 99268,
           "final": "https://www.getyourguide.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 99266,
+          "bytes": 99268,
           "final": "https://www.getyourguide.com/"
         }
       },
@@ -4204,32 +4166,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 2029,
+          "bytes": 2031,
           "final": "https://www.glassdoor.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 2029,
+          "bytes": 2031,
           "final": "https://www.glassdoor.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 2029,
+          "bytes": 2031,
           "final": "https://www.glassdoor.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 2029,
+          "bytes": 2031,
           "final": "https://www.glassdoor.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 2029,
+          "bytes": 2031,
           "final": "https://www.glassdoor.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 2029,
+          "bytes": 2031,
           "final": "https://www.glassdoor.com/"
         }
       },
@@ -4255,32 +4217,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 6017,
+          "bytes": 6018,
           "final": "https://www.goat.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 6017,
+          "bytes": 6018,
           "final": "https://www.goat.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 6017,
+          "bytes": 6018,
           "final": "https://www.goat.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 6017,
+          "bytes": 6018,
           "final": "https://www.goat.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 6017,
+          "bytes": 6018,
           "final": "https://www.goat.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 6017,
+          "bytes": 6018,
           "final": "https://www.goat.com/"
         }
       },
@@ -4341,32 +4303,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 5203,
+          "bytes": 5206,
           "final": "https://www.gopuff.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 2365972,
+          "bytes": 2366223,
           "final": "https://www.gopuff.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 5441,
+          "bytes": 5447,
           "final": "https://www.gopuff.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 5457,
+          "bytes": 5458,
           "final": "https://www.gopuff.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 2366096,
+          "bytes": 2366770,
           "final": "https://www.gopuff.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 2365889,
+          "bytes": 2366880,
           "final": "https://www.gopuff.com/"
         }
       },
@@ -4384,7 +4346,7 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 18271,
+          "bytes": 18267,
           "final": "https://www.grainger.com/"
         },
         "chatgpt_user": {
@@ -4399,7 +4361,7 @@
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 18271,
+          "bytes": 18267,
           "final": "https://www.grainger.com/"
         },
         "gptbot": {
@@ -4633,32 +4595,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 372274,
+          "bytes": 372286,
           "final": "https://www.hawaiianairlines.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 372274,
+          "bytes": 372286,
           "final": "https://www.hawaiianairlines.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 372274,
+          "bytes": 372286,
           "final": "https://www.hawaiianairlines.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 372274,
+          "bytes": 372286,
           "final": "https://www.hawaiianairlines.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 327461,
+          "bytes": 327473,
           "final": "https://www.hawaiianairlines.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 372274,
+          "bytes": 372286,
           "final": "https://www.hawaiianairlines.com/"
         }
       },
@@ -4688,17 +4650,17 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 917893,
+          "bytes": 917892,
           "final": "https://www.hertz.com/us/en"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 917893,
+          "bytes": 917892,
           "final": "https://www.hertz.com/us/en"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 917893,
+          "bytes": 917892,
           "final": "https://www.hertz.com/us/en"
         },
         "gptbot": {
@@ -4744,10 +4706,10 @@
           "gptbot"
         ],
         "bytes": {
-          "browser": 35165,
+          "browser": 35166,
           "chatgpt_user": 917893,
           "claude_user": 917892,
-          "perplexity_user": 917893,
+          "perplexity_user": 917894,
           "gptbot": 917893
         }
       }
@@ -4773,8 +4735,8 @@
           "final": "https://www.hilton.com/en/"
         },
         "perplexity_user": {
-          "status": 403,
-          "bytes": 121973,
+          "status": 0,
+          "bytes": 0,
           "final": "https://www.hilton.com/"
         },
         "gptbot": {
@@ -4840,12 +4802,12 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 2215363,
+          "bytes": 2197746,
           "final": "https://www2.hm.com/en_us/index.html"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 2215363,
+          "bytes": 2197746,
           "final": "https://www2.hm.com/en_us/index.html"
         },
         "perplexity_user": {
@@ -4855,7 +4817,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 2215363,
+          "bytes": 2197746,
           "final": "https://www2.hm.com/en_us/index.html"
         },
         "script": {
@@ -4878,32 +4840,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 145638,
+          "bytes": 145637,
           "final": "https://www.hobbylobby.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 145637,
+          "bytes": 145638,
           "final": "https://www.hobbylobby.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 145637,
+          "bytes": 145638,
           "final": "https://www.hobbylobby.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 145636,
+          "bytes": 145638,
           "final": "https://www.hobbylobby.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 145638,
+          "bytes": 145639,
           "final": "https://www.hobbylobby.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 145638,
+          "bytes": 145637,
           "final": "https://www.hobbylobby.com/"
         }
       },
@@ -4978,32 +4940,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 5223,
+          "bytes": 5228,
           "final": "https://www.homeadvisor.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 4549,
+          "bytes": 4550,
           "final": "https://www.homeadvisor.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 4549,
+          "bytes": 4550,
           "final": "https://www.homeadvisor.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 4549,
+          "bytes": 4550,
           "final": "https://www.homeadvisor.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 4549,
+          "bytes": 4550,
           "final": "https://www.homeadvisor.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 4549,
+          "bytes": 4550,
           "final": "https://www.homeadvisor.com/"
         }
       },
@@ -5028,22 +4990,22 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1177664,
+          "bytes": 1176689,
           "final": "https://www.homedepot.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1177664,
+          "bytes": 1176690,
           "final": "https://www.homedepot.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 371,
+          "bytes": 369,
           "final": "https://www.homedepot.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1177664,
+          "bytes": 1176690,
           "final": "https://www.homedepot.com/"
         },
         "script": {
@@ -5066,32 +5028,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 368706,
+          "bytes": 368688,
           "final": "https://www.hostelworld.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 368417,
+          "bytes": 368788,
           "final": "https://www.hostelworld.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 368569,
+          "bytes": 368684,
           "final": "https://www.hostelworld.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 368650,
+          "bytes": 368742,
           "final": "https://www.hostelworld.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 368541,
+          "bytes": 368625,
           "final": "https://www.hostelworld.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 368401,
+          "bytes": 368610,
           "final": "https://www.hostelworld.com/"
         }
       },
@@ -5116,17 +5078,17 @@
       "identities": {
         "browser": {
           "status": 429,
-          "bytes": 27753,
+          "bytes": 27810,
           "final": "https://www.hotels.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 838062,
+          "bytes": 838435,
           "final": "https://www.hotels.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 840122,
+          "bytes": 838276,
           "final": "https://www.hotels.com/"
         },
         "perplexity_user": {
@@ -5136,12 +5098,12 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 839629,
+          "bytes": 839750,
           "final": "https://www.hotels.com/"
         },
         "script": {
           "status": 429,
-          "bytes": 27637,
+          "bytes": 27686,
           "final": "https://www.hotels.com/"
         }
       },
@@ -5159,7 +5121,7 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 12858,
+          "bytes": 12857,
           "final": "https://www.hyatt.com/"
         },
         "chatgpt_user": {
@@ -5174,7 +5136,7 @@
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 12858,
+          "bytes": 12857,
           "final": "https://www.hyatt.com/"
         },
         "gptbot": {
@@ -5184,7 +5146,7 @@
         },
         "script": {
           "status": 403,
-          "bytes": 12858,
+          "bytes": 12857,
           "final": "https://www.hyatt.com/"
         }
       },
@@ -5202,7 +5164,7 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 365,
+          "bytes": 363,
           "final": "https://www.ihg.com/"
         },
         "chatgpt_user": {
@@ -5217,7 +5179,7 @@
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 365,
+          "bytes": 363,
           "final": "https://www.ihg.com/"
         },
         "gptbot": {
@@ -5227,7 +5189,7 @@
         },
         "script": {
           "status": 200,
-          "bytes": 278574,
+          "bytes": 277554,
           "final": "https://www.ihg.com/hotels/us/en/reservation"
         }
       },
@@ -5250,7 +5212,7 @@
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 4550,
+          "bytes": 4551,
           "final": "https://www.ikea.com/"
         },
         "claude_user": {
@@ -5265,7 +5227,7 @@
         },
         "gptbot": {
           "status": 403,
-          "bytes": 4550,
+          "bytes": 4551,
           "final": "https://www.ikea.com/"
         },
         "script": {
@@ -5301,32 +5263,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 27225,
+          "bytes": 27224,
           "final": "https://www.indeed.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 27227,
+          "bytes": 27230,
           "final": "https://www.indeed.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 27337,
+          "bytes": 27338,
           "final": "https://www.indeed.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 27350,
+          "bytes": 27351,
           "final": "https://www.indeed.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 27207,
+          "bytes": 27214,
           "final": "https://www.indeed.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 25916,
+          "bytes": 25917,
           "final": "https://www.indeed.com/"
         }
       },
@@ -5344,32 +5306,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 647843,
+          "bytes": 904779,
           "final": "https://www.instacart.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 647820,
+          "bytes": 902284,
           "final": "https://www.instacart.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 647821,
+          "bytes": 904622,
           "final": "https://www.instacart.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 647694,
+          "bytes": 904630,
           "final": "https://www.instacart.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 647643,
+          "bytes": 904579,
           "final": "https://www.instacart.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 645323,
+          "bytes": 904585,
           "final": "https://www.instacart.com/"
         }
       },
@@ -5404,17 +5366,17 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 370,
+          "bytes": 368,
           "final": "https://www.jcpenney.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1022917,
+          "bytes": 1019048,
           "final": "https://www.jcpenney.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 671467,
+          "bytes": 667611,
           "final": "https://www.jcpenney.com/"
         },
         "perplexity_user": {
@@ -5424,7 +5386,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1022917,
+          "bytes": 1019047,
           "final": "https://www.jcpenney.com/"
         },
         "script": {
@@ -5452,27 +5414,27 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1353428,
+          "bytes": 1350303,
           "final": "https://www.jcrew.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1351942,
+          "bytes": 1350303,
           "final": "https://www.jcrew.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 1352098,
+          "bytes": 1350458,
           "final": "https://www.jcrew.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1351942,
+          "bytes": 1350309,
           "final": "https://www.jcrew.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 1352097,
+          "bytes": 1350458,
           "final": "https://www.jcrew.com/"
         }
       },
@@ -5490,32 +5452,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 703306,
+          "bytes": 700510,
           "final": "https://www.jetblue.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 703306,
+          "bytes": 700510,
           "final": "https://www.jetblue.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 703306,
+          "bytes": 700510,
           "final": "https://www.jetblue.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 703306,
+          "bytes": 700510,
           "final": "https://www.jetblue.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 703306,
+          "bytes": 700510,
           "final": "https://www.jetblue.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 703306,
+          "bytes": 700510,
           "final": "https://www.jetblue.com/"
         }
       },
@@ -5540,32 +5502,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 318134,
+          "bytes": 318619,
           "final": "https://www.michaels.com/lp/welcome-joann?joannweb"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 318134,
+          "bytes": 318619,
           "final": "https://www.michaels.com/lp/welcome-joann?joannweb"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 318134,
+          "bytes": 318619,
           "final": "https://www.michaels.com/lp/welcome-joann?joannweb"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 318134,
+          "bytes": 318620,
           "final": "https://www.michaels.com/lp/welcome-joann?joannweb"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 318134,
+          "bytes": 318620,
           "final": "https://www.michaels.com/lp/welcome-joann?joannweb"
         },
         "script": {
           "status": 200,
-          "bytes": 599,
+          "bytes": 598,
           "final": "https://www.michaels.com/lp/welcome-joann?joannweb"
         }
       },
@@ -5590,7 +5552,7 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 1664219,
+          "bytes": 1666292,
           "final": "https://www.kayak.com/"
         },
         "chatgpt_user": {
@@ -5600,12 +5562,12 @@
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1661092,
-          "final": "https://www.kayak.com/"
+          "bytes": 4954,
+          "final": "https://www.kayak.com/sitecaptcha.html?out=%2F"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 1661128,
+          "bytes": 1663275,
           "final": "https://www.kayak.com/"
         },
         "gptbot": {
@@ -5638,6 +5600,7 @@
       "difference_recheck": {
         "proposed": [
           "chatgpt_user",
+          "claude_user",
           "gptbot"
         ],
         "held": [
@@ -5645,8 +5608,9 @@
           "gptbot"
         ],
         "bytes": {
-          "browser": 1664189,
+          "browser": 1666312,
           "chatgpt_user": 4954,
+          "claude_user": 1663249,
           "gptbot": 4954
         }
       }
@@ -5658,27 +5622,27 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 365,
+          "bytes": 363,
           "final": "https://www.kbb.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 584634,
+          "bytes": 598887,
           "final": "https://www.kbb.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1011010,
+          "bytes": 599699,
           "final": "https://www.kbb.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 365,
+          "bytes": 363,
           "final": "https://www.kbb.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 585221,
+          "bytes": 599712,
           "final": "https://www.kbb.com/"
         },
         "script": {
@@ -5706,7 +5670,7 @@
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 363,
+          "bytes": 365,
           "final": "https://www.klm.com/"
         },
         "claude_user": {
@@ -5787,17 +5751,17 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 367,
+          "bytes": 365,
           "final": "https://www.kohls.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 636670,
+          "bytes": 638187,
           "final": "https://www.kohls.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 636670,
+          "bytes": 638188,
           "final": "https://www.kohls.com/"
         },
         "perplexity_user": {
@@ -5807,12 +5771,12 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 636670,
+          "bytes": 638187,
           "final": "https://www.kohls.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 367,
+          "bytes": 365,
           "final": "https://www.kohls.com/"
         }
       },
@@ -5830,17 +5794,17 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 5232,
+          "bytes": 5234,
           "final": "https://www.lastminute.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 5241,
+          "bytes": 5243,
           "final": "https://www.lastminute.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 5351,
+          "bytes": 5349,
           "final": "https://www.lastminute.com/"
         },
         "perplexity_user": {
@@ -5850,12 +5814,12 @@
         },
         "gptbot": {
           "status": 403,
-          "bytes": 5219,
+          "bytes": 5223,
           "final": "https://www.lastminute.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 5104,
+          "bytes": 5105,
           "final": "https://www.lastminute.com/"
         }
       },
@@ -5873,7 +5837,7 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 366,
+          "bytes": 364,
           "final": "https://www.levi.com/"
         },
         "chatgpt_user": {
@@ -5916,32 +5880,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 144526,
+          "bytes": 144436,
           "final": "https://www.linkedin.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 139736,
+          "bytes": 139646,
           "final": "https://www.linkedin.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 140973,
+          "bytes": 140883,
           "final": "https://www.linkedin.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 140973,
+          "bytes": 140883,
           "final": "https://www.linkedin.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 139733,
+          "bytes": 139646,
           "final": "https://www.linkedin.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 140973,
+          "bytes": 140883,
           "final": "https://www.linkedin.com/"
         }
       },
@@ -5995,32 +5959,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 498888,
+          "bytes": 508658,
           "final": "https://www.livenation.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 498888,
+          "bytes": 508658,
           "final": "https://www.livenation.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 498888,
+          "bytes": 508658,
           "final": "https://www.livenation.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 498888,
+          "bytes": 508658,
           "final": "https://www.livenation.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 498888,
+          "bytes": 508658,
           "final": "https://www.livenation.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 498888,
+          "bytes": 508658,
           "final": "https://www.livenation.com/"
         }
       },
@@ -6050,27 +6014,27 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1055191,
+          "bytes": 1224264,
           "final": "https://www.lowes.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 357757,
+          "bytes": 344728,
           "final": "https://www.lowes.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 367,
+          "bytes": 365,
           "final": "https://www.lowes.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1055191,
+          "bytes": 1224264,
           "final": "https://www.lowes.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 5069,
+          "bytes": 5065,
           "final": "https://www.lowes.com/"
         }
       },
@@ -6107,10 +6071,10 @@
           "gptbot"
         ],
         "bytes": {
-          "browser": 5068,
-          "chatgpt_user": 1055191,
-          "claude_user": 357788,
-          "gptbot": 1055191
+          "browser": 5064,
+          "chatgpt_user": 1224264,
+          "claude_user": 344728,
+          "gptbot": 1224264
         }
       }
     },
@@ -6121,32 +6085,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 5255,
+          "bytes": 5257,
           "final": "https://www.lufthansa.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 11664,
+          "bytes": 11665,
           "final": "https://www.lufthansa.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 11664,
+          "bytes": 11665,
           "final": "https://www.lufthansa.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 11664,
+          "bytes": 11665,
           "final": "https://www.lufthansa.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 11664,
+          "bytes": 11665,
           "final": "https://www.lufthansa.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 11664,
+          "bytes": 11665,
           "final": "https://www.lufthansa.com/"
         }
       },
@@ -6164,17 +6128,17 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 372,
+          "bytes": 370,
           "final": "https://shop.lululemon.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 2355606,
+          "bytes": 2355750,
           "final": "https://shop.lululemon.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 2355606,
+          "bytes": 2355750,
           "final": "https://shop.lululemon.com/"
         },
         "perplexity_user": {
@@ -6184,7 +6148,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 2355606,
+          "bytes": 2355750,
           "final": "https://shop.lululemon.com/"
         },
         "script": {
@@ -6207,32 +6171,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 9901,
+          "bytes": 9900,
           "final": "https://www.macys.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1893895,
+          "bytes": 3840471,
           "final": "https://www.macys.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1894288,
+          "bytes": 1900409,
           "final": "https://www.macys.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 9901,
+          "bytes": 9900,
           "final": "https://www.macys.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1893895,
+          "bytes": 3840471,
           "final": "https://www.macys.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 9901,
+          "bytes": 9900,
           "final": "https://www.macys.com/"
         }
       },
@@ -6255,27 +6219,27 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 3806107,
+          "bytes": 3805743,
           "final": "https://www.madewell.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 3806107,
+          "bytes": 3805743,
           "final": "https://www.madewell.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 3806258,
+          "bytes": 3805894,
           "final": "https://www.madewell.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 3806107,
+          "bytes": 3805743,
           "final": "https://www.madewell.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 3806258,
+          "bytes": 3805894,
           "final": "https://www.madewell.com/"
         }
       },
@@ -6293,12 +6257,12 @@
       "identities": {
         "browser": {
           "status": 429,
-          "bytes": 25209,
+          "bytes": 25217,
           "final": "https://shop.mango.com/"
         },
         "chatgpt_user": {
           "status": 429,
-          "bytes": 25211,
+          "bytes": 25201,
           "final": "https://shop.mango.com/"
         },
         "claude_user": {
@@ -6308,17 +6272,17 @@
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 367,
+          "bytes": 365,
           "final": "https://www.mango.com/"
         },
         "gptbot": {
           "status": 429,
-          "bytes": 25201,
+          "bytes": 25207,
           "final": "https://shop.mango.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 367,
+          "bytes": 365,
           "final": "https://www.mango.com/"
         }
       },
@@ -6341,12 +6305,12 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 622170,
+          "bytes": 623293,
           "final": "https://www.marriott.com/default.mi"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 622170,
+          "bytes": 623293,
           "final": "https://www.marriott.com/default.mi"
         },
         "perplexity_user": {
@@ -6356,7 +6320,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 622170,
+          "bytes": 623293,
           "final": "https://www.marriott.com/default.mi"
         },
         "script": {
@@ -6379,32 +6343,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 64962,
+          "bytes": 64155,
           "final": "https://matchesfashion.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 64962,
+          "bytes": 64155,
           "final": "https://matchesfashion.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 64962,
+          "bytes": 64155,
           "final": "https://matchesfashion.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 64962,
+          "bytes": 64155,
           "final": "https://matchesfashion.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 64962,
+          "bytes": 64155,
           "final": "https://matchesfashion.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 64962,
+          "bytes": 64155,
           "final": "https://matchesfashion.com/"
         }
       },
@@ -6434,7 +6398,7 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1042,
+          "bytes": 1029,
           "final": "https://www.menards.com/"
         },
         "claude_user": {
@@ -6449,7 +6413,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1036,
+          "bytes": 1034,
           "final": "https://www.menards.com/"
         },
         "script": {
@@ -6472,27 +6436,27 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 5212,
+          "bytes": 5219,
           "final": "https://www.mercari.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 5216,
+          "bytes": 5224,
           "final": "https://www.mercari.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 5329,
+          "bytes": 5336,
           "final": "https://www.mercari.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 5347,
+          "bytes": 5343,
           "final": "https://www.mercari.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 5203,
+          "bytes": 5209,
           "final": "https://www.mercari.com/"
         },
         "script": {
@@ -6515,32 +6479,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 658028,
+          "bytes": 657853,
           "final": "https://www.michaels.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 658028,
+          "bytes": 657853,
           "final": "https://www.michaels.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 658028,
+          "bytes": 657853,
           "final": "https://www.michaels.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 658027,
+          "bytes": 657854,
           "final": "https://www.michaels.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 658028,
+          "bytes": 657853,
           "final": "https://www.michaels.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 598,
+          "bytes": 597,
           "final": "https://www.michaels.com/"
         }
       },
@@ -6565,7 +6529,7 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 1366020,
+          "bytes": 1368067,
           "final": "https://www.momondo.com/"
         },
         "chatgpt_user": {
@@ -6575,12 +6539,12 @@
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1374501,
+          "bytes": 1376482,
           "final": "https://www.momondo.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 1374501,
+          "bytes": 1376592,
           "final": "https://www.momondo.com/"
         },
         "gptbot": {
@@ -6620,7 +6584,7 @@
           "gptbot"
         ],
         "bytes": {
-          "browser": 1366036,
+          "browser": 1368083,
           "chatgpt_user": 4954,
           "gptbot": 4954
         }
@@ -6638,7 +6602,7 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 287460,
+          "bytes": 331283,
           "final": "https://www.monster.com/"
         },
         "claude_user": {
@@ -6653,7 +6617,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 287459,
+          "bytes": 331283,
           "final": "https://www.monster.com/"
         },
         "script": {
@@ -6681,12 +6645,12 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 731008,
+          "bytes": 730387,
           "final": "https://www.mrporter.com/en-us/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 731008,
+          "bytes": 730387,
           "final": "https://www.mrporter.com/en-us/"
         },
         "perplexity_user": {
@@ -6696,7 +6660,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 731008,
+          "bytes": 730387,
           "final": "https://www.mrporter.com/en-us/"
         },
         "script": {
@@ -6724,12 +6688,12 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 673033,
+          "bytes": 676001,
           "final": "https://www.net-a-porter.com/en-us/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 676904,
+          "bytes": 676001,
           "final": "https://www.net-a-porter.com/en-us/"
         },
         "perplexity_user": {
@@ -6739,7 +6703,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 676904,
+          "bytes": 676001,
           "final": "https://www.net-a-porter.com/en-us/"
         },
         "script": {
@@ -6762,17 +6726,17 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 633,
+          "bytes": 634,
           "final": "https://www.newbalance.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 646838,
+          "bytes": 647101,
           "final": "https://www.newbalance.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 646877,
+          "bytes": 646079,
           "final": "https://www.newbalance.com/"
         },
         "perplexity_user": {
@@ -6782,12 +6746,12 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 646364,
+          "bytes": 646085,
           "final": "https://www.newbalance.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 368,
+          "bytes": 372,
           "final": "https://www.newbalance.com/"
         }
       },
@@ -6805,12 +6769,12 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 5206,
+          "bytes": 5202,
           "final": "https://www.newegg.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 5234,
+          "bytes": 5228,
           "final": "https://www.newegg.com/"
         },
         "claude_user": {
@@ -6820,12 +6784,12 @@
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 843680,
+          "bytes": 842792,
           "final": "https://www.newegg.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 5217,
+          "bytes": 5215,
           "final": "https://www.newegg.com/"
         },
         "script": {
@@ -6848,17 +6812,17 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 1020810,
+          "bytes": 1021065,
           "final": "https://www.nike.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1117858,
+          "bytes": 1117603,
           "final": "https://www.nike.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1117858,
+          "bytes": 1117603,
           "final": "https://www.nike.com/"
         },
         "perplexity_user": {
@@ -6868,12 +6832,12 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1117858,
+          "bytes": 1117603,
           "final": "https://www.nike.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 1020810,
+          "bytes": 1021066,
           "final": "https://www.nike.com/"
         }
       },
@@ -6902,32 +6866,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 255183,
+          "bytes": 256515,
           "final": "https://www.nordstrom.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 87029,
+          "bytes": 86377,
           "final": "https://www.nordstrom.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 87029,
+          "bytes": 86377,
           "final": "https://www.nordstrom.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 87029,
+          "bytes": 86377,
           "final": "https://www.nordstrom.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 87029,
+          "bytes": 86377,
           "final": "https://www.nordstrom.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 255184,
+          "bytes": 256518,
           "final": "https://www.nordstrom.com/"
         }
       },
@@ -6963,11 +6927,11 @@
           "gptbot"
         ],
         "bytes": {
-          "browser": 255183,
-          "chatgpt_user": 87029,
-          "claude_user": 87029,
-          "perplexity_user": 87029,
-          "gptbot": 87029
+          "browser": 256515,
+          "chatgpt_user": 86377,
+          "claude_user": 86377,
+          "perplexity_user": 86377,
+          "gptbot": 86377
         }
       }
     },
@@ -6978,12 +6942,12 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 5218,
+          "bytes": 5224,
           "final": "https://www.northerntool.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 5226,
+          "bytes": 5223,
           "final": "https://www.northerntool.com/"
         },
         "claude_user": {
@@ -7021,32 +6985,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 569702,
+          "bytes": 573089,
           "final": "https://offerup.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 563994,
+          "bytes": 570219,
           "final": "https://offerup.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 564346,
+          "bytes": 569569,
           "final": "https://offerup.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 563893,
+          "bytes": 570456,
           "final": "https://offerup.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 522466,
+          "bytes": 523071,
           "final": "https://offerup.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 8081,
+          "bytes": 8083,
           "final": "https://www.offerup.com/"
         }
       },
@@ -7071,32 +7035,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 3171490,
+          "bytes": 2706924,
           "final": "https://www.officedepot.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1264667,
+          "bytes": 1265635,
           "final": "https://www.officedepot.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1264667,
+          "bytes": 1265635,
           "final": "https://www.officedepot.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 1264667,
+          "bytes": 1258511,
           "final": "https://www.officedepot.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1264667,
+          "bytes": 1258511,
           "final": "https://www.officedepot.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 3171480,
+          "bytes": 2706838,
           "final": "https://www.officedepot.com/"
         }
       },
@@ -7132,11 +7096,11 @@
           "gptbot"
         ],
         "bytes": {
-          "browser": 3171566,
-          "chatgpt_user": 1264667,
-          "claude_user": 1264667,
-          "perplexity_user": 1264667,
-          "gptbot": 1264667
+          "browser": 2706924,
+          "chatgpt_user": 1258511,
+          "claude_user": 1258511,
+          "perplexity_user": 1258511,
+          "gptbot": 1258511
         }
       }
     },
@@ -7147,32 +7111,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 1057214,
+          "bytes": 1063157,
           "final": "https://oldnavy.gap.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 321602,
+          "bytes": 322944,
           "final": "https://oldnavy.gap.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 321602,
+          "bytes": 322944,
           "final": "https://oldnavy.gap.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 321751,
+          "bytes": 323093,
           "final": "https://oldnavy.gap.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 321602,
+          "bytes": 322944,
           "final": "https://oldnavy.gap.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 1035890,
+          "bytes": 1042569,
           "final": "https://oldnavy.gap.com/"
         }
       },
@@ -7208,11 +7172,11 @@
           "gptbot"
         ],
         "bytes": {
-          "browser": 1057213,
-          "chatgpt_user": 321602,
-          "claude_user": 321602,
-          "perplexity_user": 321751,
-          "gptbot": 321602
+          "browser": 1063192,
+          "chatgpt_user": 322944,
+          "claude_user": 322944,
+          "perplexity_user": 323093,
+          "gptbot": 322944
         }
       }
     },
@@ -7223,32 +7187,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 532687,
+          "bytes": 533273,
           "final": "https://www.opendoor.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 532687,
+          "bytes": 533273,
           "final": "https://www.opendoor.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 532687,
+          "bytes": 533273,
           "final": "https://www.opendoor.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 532687,
+          "bytes": 533273,
           "final": "https://www.opendoor.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 532926,
+          "bytes": 533273,
           "final": "https://www.opendoor.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 532926,
+          "bytes": 533273,
           "final": "https://www.opendoor.com/"
         }
       },
@@ -7278,12 +7242,12 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 545628,
+          "bytes": 545718,
           "final": "https://www.opentable.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 545638,
+          "bytes": 545728,
           "final": "https://www.opentable.com/"
         },
         "perplexity_user": {
@@ -7293,7 +7257,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 545606,
+          "bytes": 545696,
           "final": "https://www.opentable.com/"
         },
         "script": {
@@ -7316,7 +7280,7 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 76629,
+          "bytes": 76630,
           "final": "https://www.opodo.com/"
         },
         "chatgpt_user": {
@@ -7336,12 +7300,12 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 76629,
+          "bytes": 76630,
           "final": "https://www.opodo.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 76629,
+          "bytes": 76630,
           "final": "https://www.opodo.com/"
         }
       },
@@ -7366,32 +7330,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 122863,
+          "bytes": 122859,
           "final": "https://www.optum.com/en/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 122866,
+          "bytes": 122857,
           "final": "https://www.optum.com/en/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 122866,
+          "bytes": 122857,
           "final": "https://www.optum.com/en/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 122866,
+          "bytes": 122857,
           "final": "https://www.optum.com/en/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 122866,
+          "bytes": 122857,
           "final": "https://www.optum.com/en/"
         },
         "script": {
           "status": 200,
-          "bytes": 122866,
+          "bytes": 122857,
           "final": "https://www.optum.com/en/"
         }
       },
@@ -7416,32 +7380,32 @@
       "identities": {
         "browser": {
           "status": 429,
-          "bytes": 27260,
+          "bytes": 27296,
           "final": "https://www.orbitz.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1431916,
+          "bytes": 1437560,
           "final": "https://www.orbitz.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1431966,
+          "bytes": 1437537,
           "final": "https://www.orbitz.com/"
         },
         "perplexity_user": {
           "status": 429,
-          "bytes": 27244,
+          "bytes": 27287,
           "final": "https://www.orbitz.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1432006,
+          "bytes": 1437444,
           "final": "https://www.orbitz.com/"
         },
         "script": {
           "status": 429,
-          "bytes": 27160,
+          "bytes": 27189,
           "final": "https://www.orbitz.com/"
         }
       },
@@ -7459,12 +7423,12 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 5678,
+          "bytes": 5677,
           "final": "https://www.oreillyauto.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 5679,
+          "bytes": 5678,
           "final": "https://www.oreillyauto.com/"
         },
         "claude_user": {
@@ -7474,17 +7438,17 @@
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 5679,
+          "bytes": 5678,
           "final": "https://www.oreillyauto.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 5679,
+          "bytes": 5678,
           "final": "https://www.oreillyauto.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 5679,
+          "bytes": 5678,
           "final": "https://www.oreillyauto.com/"
         }
       },
@@ -7509,17 +7473,17 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 301611,
+          "bytes": 508743,
           "final": "https://www.overstock.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 301412,
+          "bytes": 508544,
           "final": "https://www.overstock.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 301412,
+          "bytes": 508544,
           "final": "https://www.overstock.com/"
         },
         "perplexity_user": {
@@ -7529,12 +7493,12 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 301412,
+          "bytes": 508544,
           "final": "https://www.overstock.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 369,
+          "bytes": 371,
           "final": "https://www.overstock.com/"
         }
       },
@@ -7561,7 +7525,7 @@
           "perplexity_user"
         ],
         "bytes": {
-          "browser": 301611,
+          "browser": 508743,
           "perplexity_user": 115545
         }
       }
@@ -7645,32 +7609,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 5202,
+          "bytes": 5210,
           "final": "https://www.petco.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 5879,
+          "bytes": 5880,
           "final": "https://www.petco.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 5879,
+          "bytes": 5880,
           "final": "https://www.petco.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 5879,
+          "bytes": 5880,
           "final": "https://www.petco.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 5879,
+          "bytes": 5880,
           "final": "https://www.petco.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 5879,
+          "bytes": 5880,
           "final": "https://www.petco.com/"
         }
       },
@@ -7688,32 +7652,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 332916,
+          "bytes": 331519,
           "final": "https://www.petsmart.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 331783,
+          "bytes": 331519,
           "final": "https://www.petsmart.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 332938,
+          "bytes": 331749,
           "final": "https://www.petsmart.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 368,
+          "bytes": 370,
           "final": "https://www.petsmart.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 331783,
+          "bytes": 331519,
           "final": "https://www.petsmart.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 332938,
+          "bytes": 331749,
           "final": "https://www.petsmart.com/"
         }
       },
@@ -7742,32 +7706,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 114507,
+          "bytes": 114510,
           "final": "https://porch.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 114434,
+          "bytes": 114440,
           "final": "https://porch.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 114542,
+          "bytes": 114547,
           "final": "https://porch.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 114558,
+          "bytes": 114563,
           "final": "https://porch.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 114391,
+          "bytes": 114394,
           "final": "https://porch.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 114306,
+          "bytes": 114312,
           "final": "https://porch.com/"
         }
       },
@@ -7792,32 +7756,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 3274507,
+          "bytes": 3224431,
           "final": "https://poshmark.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 2620546,
+          "bytes": 2570318,
           "final": "https://poshmark.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 3274472,
+          "bytes": 3224466,
           "final": "https://poshmark.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 3274506,
+          "bytes": 3225487,
           "final": "https://poshmark.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 2963518,
+          "bytes": 2930429,
           "final": "https://poshmark.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 2620300,
+          "bytes": 2570202,
           "final": "https://poshmark.com/"
         }
       },
@@ -7844,8 +7808,8 @@
           "chatgpt_user"
         ],
         "bytes": {
-          "browser": 3274511,
-          "chatgpt_user": 2620458
+          "browser": 3224517,
+          "chatgpt_user": 2570300
         }
       }
     },
@@ -7856,32 +7820,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 419988,
+          "bytes": 421163,
           "final": "https://postmates.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 425493,
+          "bytes": 426672,
           "final": "https://postmates.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 425496,
+          "bytes": 426660,
           "final": "https://postmates.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 425498,
+          "bytes": 426098,
           "final": "https://postmates.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 424914,
+          "bytes": 426674,
           "final": "https://postmates.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 425456,
+          "bytes": 426634,
           "final": "https://postmates.com/"
         }
       },
@@ -7911,12 +7875,12 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 604475,
+          "bytes": 603697,
           "final": "https://www.potterybarn.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 604475,
+          "bytes": 603697,
           "final": "https://www.potterybarn.com/"
         },
         "perplexity_user": {
@@ -7926,7 +7890,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 604475,
+          "bytes": 603697,
           "final": "https://www.potterybarn.com/"
         },
         "script": {
@@ -7949,32 +7913,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 1119314,
+          "bytes": 1129188,
           "final": "https://www.prettylittlething.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1119314,
+          "bytes": 1129188,
           "final": "https://www.prettylittlething.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1119314,
+          "bytes": 1129188,
           "final": "https://www.prettylittlething.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 1119314,
+          "bytes": 1129188,
           "final": "https://www.prettylittlething.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1119314,
+          "bytes": 1129188,
           "final": "https://www.prettylittlething.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 1119314,
+          "bytes": 1129188,
           "final": "https://www.prettylittlething.com/"
         }
       },
@@ -8042,32 +8006,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 1077249,
+          "bytes": 1076275,
           "final": "https://us.puma.com/us/en"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1077249,
+          "bytes": 1134748,
           "final": "https://us.puma.com/us/en"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1135741,
+          "bytes": 1134748,
           "final": "https://us.puma.com/us/en"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 1077249,
+          "bytes": 1134748,
           "final": "https://us.puma.com/us/en"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1135741,
+          "bytes": 1134748,
           "final": "https://us.puma.com/us/en"
         },
         "script": {
           "status": 200,
-          "bytes": 1135741,
+          "bytes": 1076275,
           "final": "https://us.puma.com/us/en"
         }
       },
@@ -8097,12 +8061,12 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 707137,
+          "bytes": 707138,
           "final": "https://www.qatarairways.com/en-us/homepage.html"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 707137,
+          "bytes": 707138,
           "final": "https://www.qatarairways.com/en-us/homepage.html"
         },
         "perplexity_user": {
@@ -8112,7 +8076,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 707137,
+          "bytes": 707138,
           "final": "https://www.qatarairways.com/en-us/homepage.html"
         },
         "script": {
@@ -8135,32 +8099,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 372374,
+          "bytes": 365542,
           "final": "https://www.qvc.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 372224,
+          "bytes": 365392,
           "final": "https://www.qvc.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 372224,
+          "bytes": 365392,
           "final": "https://www.qvc.com/"
         },
         "perplexity_user": {
           "status": 418,
-          "bytes": 1042,
+          "bytes": 1044,
           "final": "https://www.qvc.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 372224,
+          "bytes": 365392,
           "final": "https://www.qvc.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 372374,
+          "bytes": 365542,
           "final": "https://www.qvc.com/"
         }
       },
@@ -8189,32 +8153,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 15514,
+          "bytes": 15513,
           "final": "https://www.radissonhotels.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 589745,
+          "bytes": 590735,
           "final": "https://www.radissonhotels.com/en-us/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 589745,
+          "bytes": 589527,
           "final": "https://www.radissonhotels.com/en-us/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 15514,
+          "bytes": 15513,
           "final": "https://www.radissonhotels.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 589744,
+          "bytes": 589527,
           "final": "https://www.radissonhotels.com/en-us/"
         },
         "script": {
           "status": 403,
-          "bytes": 16722,
+          "bytes": 15513,
           "final": "https://www.radissonhotels.com/"
         }
       },
@@ -8232,7 +8196,7 @@
       "identities": {
         "browser": {
           "status": 429,
-          "bytes": 19596,
+          "bytes": 19597,
           "final": "https://www.realtor.com/"
         },
         "chatgpt_user": {
@@ -8247,7 +8211,7 @@
         },
         "perplexity_user": {
           "status": 429,
-          "bytes": 19591,
+          "bytes": 19592,
           "final": "https://www.realtor.com/"
         },
         "gptbot": {
@@ -8257,7 +8221,7 @@
         },
         "script": {
           "status": 429,
-          "bytes": 19587,
+          "bytes": 19588,
           "final": "https://www.realtor.com/"
         }
       },
@@ -8300,7 +8264,7 @@
         },
         "script": {
           "status": 429,
-          "bytes": 1909,
+          "bytes": 1910,
           "final": "https://ratelimited.redfin.com/"
         }
       },
@@ -8318,32 +8282,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 1840449,
+          "bytes": 1840323,
           "final": "https://www.reebok.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1840449,
+          "bytes": 1840323,
           "final": "https://www.reebok.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1840449,
+          "bytes": 1840323,
           "final": "https://www.reebok.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 1840449,
+          "bytes": 1840323,
           "final": "https://www.reebok.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1840449,
+          "bytes": 1841663,
           "final": "https://www.reebok.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 1840449,
+          "bytes": 1840323,
           "final": "https://www.reebok.com/"
         }
       },
@@ -8393,7 +8357,7 @@
         },
         "script": {
           "status": 403,
-          "bytes": 363,
+          "bytes": 365,
           "final": "https://www.rei.com/"
         }
       },
@@ -8411,33 +8375,33 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 6000,
-          "final": "https://resy.com/"
+          "bytes": 1198,
+          "final": "https://www.resy.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 5997,
-          "final": "https://resy.com/"
+          "bytes": 1198,
+          "final": "https://www.resy.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 6000,
-          "final": "https://resy.com/"
+          "bytes": 1198,
+          "final": "https://www.resy.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 5999,
-          "final": "https://resy.com/"
+          "bytes": 1198,
+          "final": "https://www.resy.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 5998,
-          "final": "https://resy.com/"
+          "bytes": 1198,
+          "final": "https://www.resy.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 6000,
-          "final": "https://resy.com/"
+          "bytes": 1198,
+          "final": "https://www.resy.com/"
         }
       },
       "robots": {
@@ -8466,12 +8430,12 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 273353,
+          "bytes": 273745,
           "final": "https://www.revolve.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 273368,
+          "bytes": 273764,
           "final": "https://www.revolve.com/"
         },
         "perplexity_user": {
@@ -8758,17 +8722,17 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 921705,
+          "bytes": 920964,
           "final": "https://www.sephora.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 947007,
+          "bytes": 946162,
           "final": "https://www.sephora.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 917909,
+          "bytes": 917166,
           "final": "https://www.sephora.com/"
         },
         "perplexity_user": {
@@ -8778,7 +8742,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 947007,
+          "bytes": 946162,
           "final": "https://www.sephora.com/"
         },
         "script": {
@@ -8812,32 +8776,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 1219898,
+          "bytes": 1220740,
           "final": "https://us.shein.com/?cdn_rsite=cf&ref=www&rep=dir&ret=us"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1219245,
+          "bytes": 1218473,
           "final": "https://us.shein.com/?cdn_rsite=cf&ref=www&rep=dir&ret=us"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1204609,
+          "bytes": 1220450,
           "final": "https://us.shein.com/?cdn_rsite=cf&ref=www&rep=dir&ret=us"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 1219230,
+          "bytes": 1220499,
           "final": "https://us.shein.com/?cdn_rsite=cf&ref=www&rep=dir&ret=us"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1218836,
+          "bytes": 1220356,
           "final": "https://us.shein.com/?cdn_rsite=cf&ref=www&rep=dir&ret=us"
         },
         "script": {
           "status": 200,
-          "bytes": 1219345,
+          "bytes": 1219975,
           "final": "https://us.shein.com/?cdn_rsite=cf&ref=www&rep=dir&ret=us"
         }
       },
@@ -8912,32 +8876,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 392272,
+          "bytes": 439427,
           "final": "https://www.shipt.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 392272,
+          "bytes": 439427,
           "final": "https://www.shipt.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 392272,
+          "bytes": 439427,
           "final": "https://www.shipt.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 392272,
+          "bytes": 439427,
           "final": "https://www.shipt.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 392272,
+          "bytes": 439427,
           "final": "https://www.shipt.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 392272,
+          "bytes": 439427,
           "final": "https://www.shipt.com/"
         }
       },
@@ -8962,32 +8926,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 969705,
+          "bytes": 969578,
           "final": "https://www.skechers.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 966031,
+          "bytes": 969578,
           "final": "https://www.skechers.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 966031,
+          "bytes": 969578,
           "final": "https://www.skechers.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 966031,
+          "bytes": 969578,
           "final": "https://www.skechers.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 966031,
+          "bytes": 969578,
           "final": "https://www.skechers.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 966031,
+          "bytes": 969578,
           "final": "https://www.skechers.com/"
         }
       },
@@ -9013,32 +8977,32 @@
         "browser": {
           "status": 200,
           "bytes": 708,
-          "final": "https://www.skyscanner.com/sttc/px/captcha-v2/index.html?url=Lz8=&uuid=0713c357-f8f8-11f1-bbc6-8f52d261e65c&vid="
+          "final": "https://www.skyscanner.com/sttc/px/captcha-v2/index.html?url=Lz8=&uuid=1196cf2b-f975-11f1-9486-620425a2058c&vid="
         },
         "chatgpt_user": {
           "status": 200,
           "bytes": 708,
-          "final": "https://www.skyscanner.com/sttc/px/captcha-v2/index.html?url=Lz8=&uuid=0735a873-f8f8-11f1-bc5b-8f52d261e65c&vid="
+          "final": "https://www.skyscanner.com/sttc/px/captcha-v2/index.html?url=Lz8=&uuid=11b8bbe2-f975-11f1-94f3-620425a2058c&vid="
         },
         "claude_user": {
           "status": 200,
           "bytes": 708,
-          "final": "https://www.skyscanner.com/sttc/px/captcha-v2/index.html?url=Lz8=&uuid=07563196-f8f8-11f1-bcef-8f52d261e65c&vid="
+          "final": "https://www.skyscanner.com/sttc/px/captcha-v2/index.html?url=Lz8=&uuid=11dd5f0b-f975-11f1-bbf4-b5bd1307a199&vid="
         },
         "perplexity_user": {
           "status": 200,
           "bytes": 708,
-          "final": "https://www.skyscanner.com/sttc/px/captcha-v2/index.html?url=Lz8=&uuid=0778fc03-f8f8-11f1-bd7f-8f52d261e65c&vid="
+          "final": "https://www.skyscanner.com/sttc/px/captcha-v2/index.html?url=Lz8=&uuid=11f967f4-f975-11f1-b1f2-ba5429ffcc5d&vid="
         },
         "gptbot": {
           "status": 200,
           "bytes": 708,
-          "final": "https://www.skyscanner.com/sttc/px/captcha-v2/index.html?url=Lz8=&uuid=079cc166-f8f8-11f1-8a26-30d68f5a1dca&vid="
+          "final": "https://www.skyscanner.com/sttc/px/captcha-v2/index.html?url=Lz8=&uuid=12187c04-f975-11f1-a23c-a8b63608bfc5&vid="
         },
         "script": {
           "status": 200,
           "bytes": 708,
-          "final": "https://www.skyscanner.com/sttc/px/captcha-v2/index.html?url=Lz8=&uuid=07ba458c-f8f8-11f1-be92-8f52d261e65c&vid="
+          "final": "https://www.skyscanner.com/sttc/px/captcha-v2/index.html?url=Lz8=&uuid=1236728a-f975-11f1-bd1e-b5bd1307a199&vid="
         }
       },
       "robots": {
@@ -9066,32 +9030,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 6946,
+          "bytes": 6940,
           "final": "https://www.southwest.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 8150,
+          "bytes": 8143,
           "final": "https://www.southwest.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 8150,
+          "bytes": 8143,
           "final": "https://www.southwest.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 8525,
+          "bytes": 8519,
           "final": "https://www.southwest.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 8150,
+          "bytes": 8143,
           "final": "https://www.southwest.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 6946,
+          "bytes": 6940,
           "final": "https://www.southwest.com/"
         }
       },
@@ -9127,11 +9091,11 @@
           "gptbot"
         ],
         "bytes": {
-          "browser": 6946,
-          "chatgpt_user": 8150,
-          "claude_user": 8150,
-          "perplexity_user": 8525,
-          "gptbot": 8150
+          "browser": 6940,
+          "chatgpt_user": 8143,
+          "claude_user": 8143,
+          "perplexity_user": 8519,
+          "gptbot": 8143
         }
       }
     },
@@ -9185,32 +9149,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 530772,
+          "bytes": 531186,
           "final": "https://www.ssense.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 5198,
+          "bytes": 5199,
           "final": "https://www.ssense.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 530772,
+          "bytes": 531186,
           "final": "https://www.ssense.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 5315,
+          "bytes": 5316,
           "final": "https://www.ssense.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 5176,
+          "bytes": 5180,
           "final": "https://www.ssense.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 5058,
+          "bytes": 5057,
           "final": "https://www.ssense.com/"
         }
       },
@@ -9243,32 +9207,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 717567,
+          "bytes": 1045690,
           "final": "https://www.staples.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 2087842,
+          "bytes": 2109762,
           "final": "https://www.staples.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 2087842,
+          "bytes": 2109762,
           "final": "https://www.staples.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 367,
+          "bytes": 369,
           "final": "https://www.staples.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 2087842,
+          "bytes": 2109762,
           "final": "https://www.staples.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 717566,
+          "bytes": 717573,
           "final": "https://www.staples.com/"
         }
       },
@@ -9305,10 +9269,10 @@
           "gptbot"
         ],
         "bytes": {
-          "browser": 717564,
-          "chatgpt_user": 2087842,
-          "claude_user": 2087842,
-          "gptbot": 2087842
+          "browser": 717565,
+          "chatgpt_user": 2109762,
+          "claude_user": 2109762,
+          "gptbot": 2109762
         }
       }
     },
@@ -9319,32 +9283,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 5217,
+          "bytes": 5215,
           "final": "https://www.stockx.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 5217,
+          "bytes": 5225,
           "final": "https://www.stockx.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 323502,
+          "bytes": 323044,
           "final": "https://stockx.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 5340,
+          "bytes": 5344,
           "final": "https://www.stockx.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 5202,
+          "bytes": 5206,
           "final": "https://www.stockx.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 5086,
+          "bytes": 5084,
           "final": "https://www.stockx.com/"
         }
       },
@@ -9405,32 +9369,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 449225,
+          "bytes": 438397,
           "final": "https://www.target.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 44596,
+          "bytes": 355573,
           "final": "https://www.target.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 360087,
+          "bytes": 355573,
           "final": "https://www.target.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 360087,
+          "bytes": 355573,
           "final": "https://www.target.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 44596,
+          "bytes": 355573,
           "final": "https://www.target.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 443388,
+          "bytes": 432560,
           "final": "https://www.target.com/"
         }
       },
@@ -9466,11 +9430,11 @@
           "gptbot"
         ],
         "bytes": {
-          "browser": 449225,
-          "chatgpt_user": 44596,
-          "claude_user": 360087,
-          "perplexity_user": 360087,
-          "gptbot": 44596
+          "browser": 438397,
+          "chatgpt_user": 355573,
+          "claude_user": 355573,
+          "perplexity_user": 355573,
+          "gptbot": 355573
         }
       }
     },
@@ -9481,32 +9445,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 359368,
+          "bytes": 359901,
           "final": "https://www.taskrabbit.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 359318,
+          "bytes": 359865,
           "final": "https://www.taskrabbit.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 359368,
+          "bytes": 359903,
           "final": "https://www.taskrabbit.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 359332,
+          "bytes": 359851,
           "final": "https://www.taskrabbit.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 359368,
+          "bytes": 359865,
           "final": "https://www.taskrabbit.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 359378,
+          "bytes": 359865,
           "final": "https://www.taskrabbit.com/"
         }
       },
@@ -9536,7 +9500,7 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 279619,
+          "bytes": 279620,
           "final": "https://www.temu.com/"
         },
         "claude_user": {
@@ -9556,7 +9520,7 @@
         },
         "script": {
           "status": 200,
-          "bytes": 301816,
+          "bytes": 301935,
           "final": "https://www.temu.com/"
         }
       },
@@ -9760,32 +9724,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 5977,
+          "bytes": 5980,
           "final": "https://www.ticketmaster.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 5977,
+          "bytes": 5980,
           "final": "https://www.ticketmaster.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 5977,
+          "bytes": 5980,
           "final": "https://www.ticketmaster.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 5977,
+          "bytes": 5980,
           "final": "https://www.ticketmaster.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 5977,
+          "bytes": 5980,
           "final": "https://www.ticketmaster.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 5977,
+          "bytes": 5980,
           "final": "https://www.ticketmaster.com/"
         }
       },
@@ -9803,32 +9767,32 @@
       "identities": {
         "browser": {
           "status": 530,
-          "bytes": 10794,
+          "bytes": 10795,
           "final": "https://www.ticketweb.com/"
         },
         "chatgpt_user": {
           "status": 530,
-          "bytes": 10794,
+          "bytes": 10795,
           "final": "https://www.ticketweb.com/"
         },
         "claude_user": {
           "status": 530,
-          "bytes": 10794,
+          "bytes": 10795,
           "final": "https://www.ticketweb.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 5966,
+          "bytes": 5969,
           "final": "https://www.ticketweb.com/"
         },
         "gptbot": {
           "status": 530,
-          "bytes": 10794,
+          "bytes": 10795,
           "final": "https://www.ticketweb.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 5966,
+          "bytes": 5969,
           "final": "https://www.ticketweb.com/"
         }
       },
@@ -9846,7 +9810,7 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 5226,
+          "bytes": 5227,
           "final": "https://www.tickpick.com/"
         },
         "chatgpt_user": {
@@ -9856,22 +9820,22 @@
         },
         "claude_user": {
           "status": 403,
-          "bytes": 5340,
+          "bytes": 5345,
           "final": "https://www.tickpick.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 5349,
+          "bytes": 5356,
           "final": "https://www.tickpick.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 5211,
+          "bytes": 5219,
           "final": "https://www.tickpick.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 5094,
+          "bytes": 5099,
           "final": "https://www.tickpick.com/"
         }
       },
@@ -9975,32 +9939,32 @@
       "identities": {
         "browser": {
           "status": 429,
-          "bytes": 27211,
+          "bytes": 27234,
           "final": "https://www.travelocity.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1437557,
+          "bytes": 1443484,
           "final": "https://www.travelocity.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1437725,
+          "bytes": 1443506,
           "final": "https://www.travelocity.com/"
         },
         "perplexity_user": {
           "status": 429,
-          "bytes": 27194,
+          "bytes": 27224,
           "final": "https://www.travelocity.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1438021,
+          "bytes": 1442903,
           "final": "https://www.travelocity.com/"
         },
         "script": {
           "status": 429,
-          "bytes": 27087,
+          "bytes": 27139,
           "final": "https://www.travelocity.com/"
         }
       },
@@ -10023,7 +9987,7 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 411017,
+          "bytes": 411021,
           "final": "https://www.tripadvisor.com/"
         },
         "claude_user": {
@@ -10069,32 +10033,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 346303,
+          "bytes": 345473,
           "final": "https://www.trivago.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 346307,
+          "bytes": 345508,
           "final": "https://www.trivago.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 338353,
+          "bytes": 337410,
           "final": "https://www.trivago.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 3824,
+          "bytes": 3825,
           "final": "https://www.trivago.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 338301,
+          "bytes": 337358,
           "final": "https://www.trivago.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 3824,
+          "bytes": 3825,
           "final": "https://www.trivago.com/"
         }
       },
@@ -10214,7 +10178,7 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 32003,
+          "bytes": 32004,
           "final": "https://www.turkishairlines.com/"
         },
         "claude_user": {
@@ -10252,32 +10216,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 156930,
+          "bytes": 156931,
           "final": "https://www.turo.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 156930,
+          "bytes": 156931,
           "final": "https://www.turo.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 156930,
+          "bytes": 156931,
           "final": "https://www.turo.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 156930,
+          "bytes": 156931,
           "final": "https://www.turo.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 156930,
+          "bytes": 156931,
           "final": "https://www.turo.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 156930,
+          "bytes": 156931,
           "final": "https://www.turo.com/"
         }
       },
@@ -10295,32 +10259,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 201414,
+          "bytes": 445137,
           "final": "https://www.ubereats.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 5269,
+          "bytes": 5271,
           "final": "https://www.ubereats.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 5381,
+          "bytes": 5382,
           "final": "https://www.ubereats.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 5393,
+          "bytes": 5394,
           "final": "https://www.ubereats.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 5250,
+          "bytes": 5256,
           "final": "https://www.ubereats.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 5134,
+          "bytes": 5135,
           "final": "https://www.ubereats.com/"
         }
       },
@@ -10355,32 +10319,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 72689,
+          "bytes": 74567,
           "final": "https://www.uline.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 72690,
+          "bytes": 72689,
           "final": "https://www.uline.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 72690,
+          "bytes": 74568,
           "final": "https://www.uline.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 72690,
+          "bytes": 74568,
           "final": "https://www.uline.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 72690,
+          "bytes": 72689,
           "final": "https://www.uline.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 72690,
+          "bytes": 74568,
           "final": "https://www.uline.com/"
         }
       },
@@ -10405,32 +10369,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 1660485,
+          "bytes": 1631309,
           "final": "https://www.ulta.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 867245,
+          "bytes": 832458,
           "final": "https://www.ulta.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 867245,
+          "bytes": 832458,
           "final": "https://www.ulta.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 867245,
+          "bytes": 832458,
           "final": "https://www.ulta.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 867245,
+          "bytes": 832458,
           "final": "https://www.ulta.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 1661894,
+          "bytes": 1627101,
           "final": "https://www.ulta.com/"
         }
       },
@@ -10466,11 +10430,11 @@
           "gptbot"
         ],
         "bytes": {
-          "browser": 1666102,
-          "chatgpt_user": 867245,
-          "claude_user": 867245,
-          "perplexity_user": 867245,
-          "gptbot": 867245
+          "browser": 1631309,
+          "chatgpt_user": 832458,
+          "claude_user": 832458,
+          "perplexity_user": 832458,
+          "gptbot": 832458
         }
       }
     },
@@ -10506,7 +10470,7 @@
         },
         "script": {
           "status": 200,
-          "bytes": 803095,
+          "bytes": 804689,
           "final": "https://www.underarmour.com/en-us/"
         }
       },
@@ -10529,12 +10493,12 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 1961220,
+          "bytes": 1961352,
           "final": "https://www.uniqlo.com/us/en/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 1961220,
+          "bytes": 1961352,
           "final": "https://www.uniqlo.com/us/en/"
         },
         "perplexity_user": {
@@ -10544,7 +10508,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 1961220,
+          "bytes": 1961352,
           "final": "https://www.uniqlo.com/us/en/"
         },
         "script": {
@@ -10572,12 +10536,12 @@
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 100996,
+          "bytes": 100998,
           "final": "https://www.united.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 100996,
+          "bytes": 100998,
           "final": "https://www.united.com/"
         },
         "perplexity_user": {
@@ -10587,7 +10551,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 100996,
+          "bytes": 100998,
           "final": "https://www.united.com/"
         },
         "script": {
@@ -10610,32 +10574,32 @@
       "identities": {
         "browser": {
           "status": 403,
-          "bytes": 343860,
+          "bytes": 343865,
           "final": "https://www.upwork.com/"
         },
         "chatgpt_user": {
           "status": 403,
-          "bytes": 5208,
+          "bytes": 5209,
           "final": "https://www.upwork.com/"
         },
         "claude_user": {
           "status": 403,
-          "bytes": 5208,
+          "bytes": 5209,
           "final": "https://www.upwork.com/"
         },
         "perplexity_user": {
           "status": 403,
-          "bytes": 5208,
+          "bytes": 5209,
           "final": "https://www.upwork.com/"
         },
         "gptbot": {
           "status": 403,
-          "bytes": 5208,
+          "bytes": 5209,
           "final": "https://www.upwork.com/"
         },
         "script": {
           "status": 403,
-          "bytes": 5208,
+          "bytes": 5209,
           "final": "https://www.upwork.com/"
         }
       },
@@ -10739,32 +10703,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 449365,
+          "bytes": 450788,
           "final": "https://www.vividseats.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 458108,
+          "bytes": 463731,
           "final": "https://www.vividseats.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 459497,
+          "bytes": 463533,
           "final": "https://www.vividseats.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 458784,
+          "bytes": 450550,
           "final": "https://www.vividseats.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 455234,
+          "bytes": 450169,
           "final": "https://www.vividseats.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 455963,
+          "bytes": 450445,
           "final": "https://www.vividseats.com/"
         }
       },
@@ -10789,32 +10753,32 @@
       "identities": {
         "browser": {
           "status": 429,
-          "bytes": 27171,
+          "bytes": 27221,
           "final": "https://www.vrbo.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 891330,
+          "bytes": 890908,
           "final": "https://www.vrbo.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 888959,
+          "bytes": 888834,
           "final": "https://www.vrbo.com/"
         },
         "perplexity_user": {
           "status": 429,
-          "bytes": 27161,
+          "bytes": 27207,
           "final": "https://www.vrbo.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 888752,
+          "bytes": 890842,
           "final": "https://www.vrbo.com/"
         },
         "script": {
           "status": 429,
-          "bytes": 27053,
+          "bytes": 27104,
           "final": "https://www.vrbo.com/"
         }
       },
@@ -10882,17 +10846,17 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 377181,
+          "bytes": 376678,
           "final": "https://www.walgreens.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 377030,
+          "bytes": 376527,
           "final": "https://www.walgreens.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 376734,
+          "bytes": 376527,
           "final": "https://www.walgreens.com/"
         },
         "perplexity_user": {
@@ -10902,12 +10866,12 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 376734,
+          "bytes": 376527,
           "final": "https://www.walgreens.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 376885,
+          "bytes": 376678,
           "final": "https://www.walgreens.com/"
         }
       },
@@ -10936,32 +10900,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 363833,
+          "bytes": 363709,
           "final": "https://www.walmart.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 363795,
+          "bytes": 362394,
           "final": "https://www.walmart.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 363833,
+          "bytes": 363709,
           "final": "https://www.walmart.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 363833,
+          "bytes": 363709,
           "final": "https://www.walmart.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 363803,
+          "bytes": 363709,
           "final": "https://www.walmart.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 363803,
+          "bytes": 363709,
           "final": "https://www.walmart.com/"
         }
       },
@@ -11072,32 +11036,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 370676,
+          "bytes": 379164,
           "final": "https://wish.shop/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 370676,
+          "bytes": 379164,
           "final": "https://wish.shop/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 370676,
+          "bytes": 379164,
           "final": "https://wish.shop/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 370676,
+          "bytes": 379164,
           "final": "https://wish.shop/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 370676,
+          "bytes": 379164,
           "final": "https://wish.shop/"
         },
         "script": {
           "status": 200,
-          "bytes": 370676,
+          "bytes": 379164,
           "final": "https://wish.shop/"
         }
       },
@@ -11122,7 +11086,7 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 2106045,
+          "bytes": 2106044,
           "final": "https://www.wizzair.com/en-gb"
         },
         "chatgpt_user": {
@@ -11137,7 +11101,7 @@
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 2106045,
+          "bytes": 2106044,
           "final": "https://www.wizzair.com/en-gb"
         },
         "gptbot": {
@@ -11147,7 +11111,7 @@
         },
         "script": {
           "status": 200,
-          "bytes": 2106045,
+          "bytes": 2106044,
           "final": "https://www.wizzair.com/en-gb"
         }
       },
@@ -11180,32 +11144,32 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 798583,
+          "bytes": 798758,
           "final": "https://www.wyndhamhotels.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 798464,
+          "bytes": 798639,
           "final": "https://www.wyndhamhotels.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 798464,
+          "bytes": 798639,
           "final": "https://www.wyndhamhotels.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 798583,
+          "bytes": 798758,
           "final": "https://www.wyndhamhotels.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 798464,
+          "bytes": 798639,
           "final": "https://www.wyndhamhotels.com/"
         },
         "script": {
           "status": 200,
-          "bytes": 798583,
+          "bytes": 798758,
           "final": "https://www.wyndhamhotels.com/"
         }
       },
@@ -11323,27 +11287,27 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 919411,
+          "bytes": 913991,
           "final": "https://www.zappos.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 919651,
+          "bytes": 913989,
           "final": "https://www.zappos.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 919661,
+          "bytes": 913756,
           "final": "https://www.zappos.com/"
         },
         "perplexity_user": {
           "status": 200,
-          "bytes": 919672,
+          "bytes": 913762,
           "final": "https://www.zappos.com/"
         },
         "gptbot": {
           "status": 200,
-          "bytes": 919392,
+          "bytes": 913966,
           "final": "https://www.zappos.com/"
         },
         "script": {
@@ -11373,17 +11337,17 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 2115,
+          "bytes": 2120,
           "final": "https://www.zara.com/"
         },
         "chatgpt_user": {
           "status": 200,
-          "bytes": 669706,
+          "bytes": 669140,
           "final": "https://www.zara.com/"
         },
         "claude_user": {
           "status": 200,
-          "bytes": 670989,
+          "bytes": 670423,
           "final": "https://www.zara.com/"
         },
         "perplexity_user": {
@@ -11393,7 +11357,7 @@
         },
         "gptbot": {
           "status": 200,
-          "bytes": 670879,
+          "bytes": 670313,
           "final": "https://www.zara.com/"
         },
         "script": {
@@ -11435,10 +11399,10 @@
           "gptbot"
         ],
         "bytes": {
-          "browser": 2115,
-          "chatgpt_user": 669706,
-          "claude_user": 670989,
-          "gptbot": 670879
+          "browser": 2120,
+          "chatgpt_user": 669140,
+          "claude_user": 670423,
+          "gptbot": 670313
         }
       }
     },
@@ -11495,7 +11459,7 @@
       "identities": {
         "browser": {
           "status": 200,
-          "bytes": 133846,
+          "bytes": 133684,
           "final": "https://www.ziprecruiter.com/"
         },
         "chatgpt_user": {
@@ -11520,7 +11484,7 @@
         },
         "script": {
           "status": 200,
-          "bytes": 109720,
+          "bytes": 133646,
           "final": "https://www.ziprecruiter.com/"
         }
       },
